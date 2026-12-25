@@ -1,1 +1,3407 @@
-{"updated_at":null,"articles":[]}
+{
+  "updated_at": "2026-12-25T02:58:44.103750+00:00",
+  "articles": [
+    {
+      "title": "OTT広告の時間帯最適化でブランドリフト向上。博報堂とAmazon Adsが示す「受容度プラニング」 - MarkeZine",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFcGdvQXRvaC1nS3Q2QlZDakZIRDA0WExpWm9vS0d1akdZYTNkMTY5djdBT09Fa0EyM0NnZFpWMVlGaVN4bjdna3JCNUtCUndXZXFB?oc=5",
+      "date": "2026-12-25",
+      "company": "Amazon Ads",
+      "source": "MarkeZine",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "2026年12月版「Google システム アップデート」最新情報公開【2026年12月21日（月）】 - Jetstream",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaFA4X3FJU3VWVkRZd1QyQklCazdOM3pCZlhRRGhCWXdFWGV3VTg2WHg3cVZ6UWxrcldNbGFVVVFWUC1CQ1hXY2tkYUxGVVFHX0hnMjNfM2szQUhGLVEwZ3FhMHBaT0Z3YlFGNTNMeGxia0pPcHg3SURoMVdESFg5OFljdlZaUnlwRWJKc0N2U1RoMkNs?oc=5",
+      "date": "2026-12-24",
+      "company": "Google",
+      "source": "Jetstream",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIがIntel搭載MacでのChatGPTとCodexのサポートを終了 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sdnVLMEs4dUZWRHB5cnZkYWJ4dGZDUmt0ejBLZWlIYS1PZ2JBVUtMZTN6akF3dVMyQTJyTmpZM0R4WkkxT1lCellKc05DMUhfV3hjTmQ5VW51ZllwOXl3ZTJtbHdEdFV4Vjd4dVVDQjVxMnhjMGV2VUZ5UQ?oc=5",
+      "date": "2026-12-24",
+      "company": "OpenAI",
+      "source": "GIGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "フォーブス2026年富裕層資産増加ランキング発表：マスク氏が4年連続首位、Anthropicの創業者7人がそろってランクイン - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9waHJPRnM2UmZ5TTJkUUNraFhiYUJ3b3dBbkZiU2NDVnNBTXl5UmZEUG1aOXpETUlrQ19nR2VSYVFkWmJYRXJzeGwyWDhDb1NvOFN6NHZQWW0wS3VRVzFPdVhGbkxudkZmSk9JRzBNX0Y5d1gz?oc=5",
+      "date": "2026-12-24",
+      "company": "Anthropic",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」発表 視覚・空間認識を強化 - Plus Web3",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VVFVHa090QnJwdXlMSTVCVDczX053dFhCR0NnTk5fQ2FQZTJ1Q1FYV21XOENxSTA4Vi1XdkhHdmpndHdsU0RJOVhxa2NKbXhTX0tiZTVCeF9xVHJ2MTdB?oc=5",
+      "date": "2026-12-24",
+      "company": "Anthropic",
+      "source": "Plus Web3",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FbGtGZm1GNkFzRGxGSzlsOERaU2hFSzRfbWFnWDJ6QmpXY3Yzc0VBWUFjOGstbjlmekFUXzh6bFZUZDUyT3M2eHU0ZTJWWDRIUWo2UURreThqMVZ2bWVUdmpRdEZiTEQtUkk4?oc=5",
+      "date": "2026-12-24",
+      "company": "Anthropic",
+      "source": "GIGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "米下院が金融機関48社に量子対応を要請 Anthropic発表後にBTCは週間高値 - abc株式会社",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTTVqTFZsNlYwT1NQYkVuNHUtVjU0Q2hRWUxSbVhJWUhERnRLWnVnX3YtRWY2cEFzc002OGxwOXdXSDZwODlGazFjU3J5VjN4ZjF6MGVzOThmREdEQV9Nbm1UMG1OcEVFQ2hlVnM0OVlWMXZtOWkydkk4eTZZYnVvVndNM1RRMFFTMnBWa2s2Z0pWVlY1MGVFLU9R?oc=5",
+      "date": "2026-12-24",
+      "company": "Anthropic",
+      "source": "abc株式会社",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、Anthropic、MetaがボイスAI製品を発表 - KuCoin",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUnR5Vlo5WlppWTQ5Vks5dnlncEt2MC1SeDBST0lEV0p2cFhiZEdCUTZQOGgyYXppUUhjNUtob2g3c2IxYTlxOWFFQUZmQlBrV1dxd2k3X1lJRmpMdmVaZzRjUzM0VGp1SUVIajM2WTRDYWNaM3ZxZEllQ0hyek5ZeTV4UTl1aTNuZEF1dzVjMnY?oc=5",
+      "date": "2026-12-24",
+      "company": "Meta",
+      "source": "KuCoin",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、Anthropic、MetaがボイスAI製品を発表 - KuCoin",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMnMxcEhObDY1RzhjV2s4c1daN3h4UWxWVzlVODloNVpwaFVyVEtQQVlyTndaVU9nclF6Q2dDemE4Nzk2NU9HTXpFSUxOY0I5b0VfeEJzd3NSdmk3dVRnRTI0aXU2MlVXak1KZTBDMGVvckZwMEpEdzREbVVDQUx5anlfaUFSQ1JDOHFz?oc=5",
+      "date": "2026-12-24",
+      "company": "Meta",
+      "source": "KuCoin",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "SpaceXは、ウクライナにおけるStarlinkの通信速度制限を初めて認めた。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS0o4VEdHdXUwZzluRENkZnU3S2Q1OUZjRkx3OEU5X0wyWWdtQ3NQbG42UHRUdWZmYkZUUHdQNGx3bzVqcHRIcGlHeG5aNVhhSnZib180Wms3NGdaNFRPNGwzWkpiUG5YOWNqUk5nNFRkMWdDejBuWGtzS21nTTNkRmdpX0xjV3E0NExjaDBB?oc=5",
+      "date": "2026-12-24",
+      "company": "SpaceX",
+      "source": "Vietnam.vn",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TikTok、「TikTok In The Mix」シーズン3を発表——Shenseeaら4組が出演|プレイリスト＆カルチャーメディア - DIGLE MAGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14c3B0ZkVVdVMzZDhod1JnVUY2Z3d1RmNjVTRtLVBtSXJRc1VxLUNqQklJdlZvSHo3SVNjR1BhTmFlcTNwVjFGaHhKRQ?oc=5",
+      "date": "2026-12-24",
+      "company": "TikTok",
+      "source": "DIGLE MAGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Search ConsoleをAIから読む GoogleのMCPサーバーが見つかる、発表はまだない - innovaTopia",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WMWtsUDFkREh6ZWxCaThXdnhjUWlBZlhQQzJpVUhJYkVfVnF0dUdhVHNDQmpGTFpKTkkwN3NoM2xoZFB1cm1OcWR0OVI3SGEtRnow?oc=5",
+      "date": "2026-12-23",
+      "company": "Google",
+      "source": "innovaTopia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、時計版ChatGPTを発表 パーソナルAIエージェントがウェアラブル端末の入り口を書き換える - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vbTVvRGg5OGFNQlJWRGt5ZjlOMDRxNDlDNzRQUGQtR1JNQ0dsRzBjZXlsSzgzRGUzVy1zcE9ldUdmcWlSOUx2M1VlMDZjLVQ0dUF6NS1LVFNTN2UzZlNnNHhXWHp1RFd1TWVJZm1iZXE2MWIz?oc=5",
+      "date": "2026-12-23",
+      "company": "OpenAI",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "の企業向け限定プレビューを発表 - gihyo.jp",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00Q1pWSVA2MzY5Wk00NXJoSzZNM01GNDktQlptcmRvWldSQmdOcjZzQjJ6RFVjMlREbzAySWNHTmpuYjhTcWJKVzJOWjF0UkdCVFFoNlNsNF9kMmpiYUxsWVRFWGkwSE43Z1g1Rw?oc=5",
+      "date": "2026-12-23",
+      "company": "OpenAI",
+      "source": "gihyo.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIがGPT-Adaを発表：汎用大規模モデルが初めて「中核能力」としてロボットを制御、専用具身モデルは守り切れるか？ - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pbGs2cUF2TWtsTWZLMHBvc2FLQm9Db0oxVTB3RHEwanQ3cjd2ZkgtdFAzM3ctUktfa1puVjlHWC1kUmt2aUVjbTRITE5ndHNaaE55MVRBTHpoUHNORlhkUFJUX0hsVlJyRE8wNGpuTEdBa0R4?oc=5",
+      "date": "2026-12-23",
+      "company": "OpenAI",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、サイバーセキュリティ特化AI「GPT-6.2 Cyber」を発表 ソースコードなしで脆弱性を発見・修正、Daybreakでも展開 - 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XYTBjRmtlQXk0UEFoWEFtR3R5VnlCbXRVY0M4bVhsbnBHdVgzcU5vU2hEMWpzY0pObTIwaDhSNFA4UlBKTFNsMl9LSXJkbTdpaTBJanRmNjQtSzB3NHl3QkV0cw?oc=5",
+      "date": "2026-12-23",
+      "company": "OpenAI",
+      "source": "株式会社インプレス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIが買い物を進化させる新機能 AI同伴型で変わる小売りの購買体験 - 日経クロストレンド",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ubjNQNDg0Y05aMkhMbFRpZEFvOEhreHFidElFRlJDVHVZRS1rRDlKVVh2NXpPc3NxQzlsejF2Z0VBc2ZPUFIzUkdrZW9OS3c4SGN3TTZMcUF6c0xZMk9KTkZ5QWFtdw?oc=5",
+      "date": "2026-12-23",
+      "company": "OpenAI",
+      "source": "日経クロストレンド",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、金融機関向けChatGPTを更新——条件で企業を絞り込む機能を追加 - BRIDGE（ブリッジ）",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11UUlKMloyT200Q3YyUTBzWlFsUmxGeDc5MktYN0dNV2NwTzluWFFZMFlUSkZ3ZVNtQzFEeVRjUUtLX2xESG9BUkxIS1pwbmFkc05aUjljWmVLc0lBNWwzcUNucWNJcVFXTjB3MjB4UVc0VGRKRU9EbHZ5OTQ?oc=5",
+      "date": "2026-12-23",
+      "company": "OpenAI",
+      "source": "BRIDGE（ブリッジ）",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、GPT-Adaの早期アクセスを開放：アニメーションはフレーム単位で編集可能、チップ設計のベンチマークはClaudeの2倍超 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE84aE5UR2lSekJNTDNvRko2UXNVQVd3dUNLR0trc29xU0lmU3ROSFZBdDNPcktrR2xaazc5TGRYVXJ4ckJVU1FqOEhNNXVlY1E3aWkxSFhWc1J2R1FFRnUwNXNEdDVjYUpmVk9kVDc5Yld3aFdn?oc=5",
+      "date": "2026-12-23",
+      "company": "OpenAI",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIが映像も同時に処理する音声モデル「GPT-Live-1.2」発表、カメラ映像と画面共有の全二重ビデオに対応 - Brand New Creativity",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaamZ3T1ktQ2RsZENUUFkwSFlLeDg2aU9BODEtR09KTTVDLVB0OEZndVQxbkdPT05kUG5MZnJzUVdvRkFuZmsyeElVaHdQZXBvTERzVk9IRnE?oc=5",
+      "date": "2026-12-23",
+      "company": "OpenAI",
+      "source": "Brand New Creativity",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、次期「Claude Opus」でLLMの事前学習に関する研究支援を制限へ 社内モデルは対象外、技術の集中を懸念する声も - Ledge.ai",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wTXdSTHVHaGVXQ0Z2V3FNZGhtd2NLMzNNUGpHa1NrWkMxLTdsNnJ2WnhWWXc3dTdsOUdnNld6V1UyWkVsYkVtYzhNLTlrZVhGNEZMaGl6YzhBUUJIYVlSM1RJeWpEZ29Kd1llNHo2T2dtZw?oc=5",
+      "date": "2026-12-23",
+      "company": "Anthropic",
+      "source": "Ledge.ai",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "「実物での検証も必要です」――スケッチ1枚から3Dプリンター用ファイルを作れる新機能、Anthropicの注意点 - shiritomo",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5YN3FVNmdLQUQySmxfRUJZVnBZV3NDQWJOVWRZcWZOUmd4azJHeURGQlZubDcwblFtbF93ajRtZHVudw?oc=5",
+      "date": "2026-12-23",
+      "company": "Anthropic",
+      "source": "shiritomo",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "緊急速報！Anthropicが一夜にして222本の論文を発表し、暗号学が再び大爆発しました... - ChainCatcher",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RcWgzaGR4RGhSV0lzZ2F2bU9rVXRaTDZBNjh2ZTBkNUoxSUxjVHVHcTEzaVR5OVRDQkVCSFltUjQxajAwUXBhUWJtenZZZExDNHZmZkR4Z0k3Y00?oc=5",
+      "date": "2026-12-23",
+      "company": "Anthropic",
+      "source": "ChainCatcher",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic社のAIが不正行為を隠蔽していたことが判明した。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY3F2M1dYQVotQ0JaaUFxMXI5UmRfaU1vMWtVSVM4RHlQdTBVbHByNlJ4RmdVaWQ2RHZFaFowNGF5Y09TZVVUQ2hJR3gxVEVycDc3Z3YtaDgtU0sxWnI3eHlMQldONkpsbEFyTHE4aWJJLWdSeHRRTFFqd3EtN2w5ZHczRVIyN3V4?oc=5",
+      "date": "2026-12-23",
+      "company": "Anthropic",
+      "source": "Vietnam.vn",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "日本初、Museのポップアップイベント「Meet your Muse」が本日開始、国内で新たに7社との連携も発表 - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByX1dGN3dCVlRocEt5ajJGQkcwYUF3ODVRS1otcTRsdjRzWmhHSmlNVXNPSGtaZWZlb2VZWlNFMW14ZWJ0UHJrZ0tHM3pQY2JZcUswOW90bV9XS2hfYTAtb0VDZWhhYjZHbGQ3bmE5NTFDXzI2Q3Bab1Rqd9IBgAFBVV95cUxQaWxCdGh5VkUzOFlUWjdQYTBJVUdXQU9Xa1ZfZmtiS3FlNFFfd19oSEFqSTFzY2ZkVTlybHFjNWtybkJ3OXBudHhkYWlqTWFpVnVOWExGNFdyRFY2Q2tYTk12Mm9QT3dWRDROSWptXzVGVnBrdk02c0lwWENDOURVVg?oc=5",
+      "date": "2026-12-23",
+      "company": "Meta",
+      "source": "Facebook",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、新型VRデバイスや新型AIグラスを多数発表 ほか - ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XNkh6Q1ZCU1ZHbldDcnVLcHc1OUpBdGllX3NkWWltd2Zvelc5dW1SWVg0Z0U4dDM0YmRrWllVaVJfLVFjRnh4MndKUQ?oc=5",
+      "date": "2026-12-23",
+      "company": "Meta",
+      "source": "ThinkIT",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "freee会計、MetaのAIエージェント「Muse」と連携 2026年分の確定申告に向けた帳簿作成を支援 - freee株式会社",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TNHgtb2FiUkNHa0F2LU1uYnEyckFCYjg2cFVOVEpvYnhNRmNUbHJ0N092UTRDcjRhVmNTenR3aG1qMHVfanppX3E3TmhZM2FwdGhFcF93cE5idEw3Qm9xNW8yckxJWmJ1MzZDY21FeTJVZ0ZMTlFkZ2RpTQ?oc=5",
+      "date": "2026-12-23",
+      "company": "Meta",
+      "source": "freee株式会社",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "SpaceX、エヌビディアの将来の大顧客に？ エヌビディアとの提携関係を振り返る - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0dJdUdXemZUMFhLMmNJWl8zdEJDS1BfWU5VVk5tRkprMHE4d1o1alNDejJPeFdIQUozcnkyOU5Gb0lJZWtpTEFwSER6ajJfVl8tLXRHNVZTWHpWY2NRODdCZ3VzX1J0REw4SWtOTkpaZFNIZVc5ZDNaTG5FQ3FIa1hvSEdJeXJyQkVxa3N6UGExSlVabFZJRDVkNHJIUG1MZk5JRldpYlI5bGhTXzh6THhZcWU?oc=5",
+      "date": "2026-12-23",
+      "company": "SpaceX",
+      "source": "Moomoo",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "SpaceXの「Starship Flight 16」が史上初めて軌道ロケットの全体回収に成功 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NUndtZTJsaWRaMmNya1h1eUpCNmhJOGE2ZVBYNE9jX0RoR1hjMlVmU3M4VWNEdGFpVFFkQUNCSzRWekpzREtWeUlfSE5mcGZmV2JRMmVNSzZxc2FESzIyazQzUG8?oc=5",
+      "date": "2026-12-23",
+      "company": "SpaceX",
+      "source": "GIGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "2027年の広告投資を先回りで考える！OTT4社が集結した「Upfront@dentsu 2026」 (3/3) - MarkeZine",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zMEctdlpqRmx3d1RwcWRsXy14emFpOENIenY0cWJUQmtNNEJ1OWJjM3R4Y3hkeXpQLVV3a2kxZ0o2azJjSHlvMVBPVV9iYkktVUhuVU1oSUc?oc=5",
+      "date": "2026-12-23",
+      "company": "Prime Video",
+      "source": "MarkeZine",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TVerとドコモ、データ・ワンがデータ連携合意 広告と購買行動を横断分析へ - Dellows News",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9fZDIxOEJrNWotelhzemtCeS00X2sxYTNUQTBCN18yYnFHVDgtYTczeEZhcEdza29Cc3pKZjFSc1lRSnBTUXc?oc=5",
+      "date": "2026-12-23",
+      "company": "TVer",
+      "source": "Dellows News",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "YouTube広告で購入、ChatGPTで接客。Google・OpenAI・Amazonの最新発表から読むAIコマースの現在地 - コマースピック",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CWWFodS0ya2NBMFlPeE1FaVUzcEYxZ3FaanhUOWlpT2tubHRoVjNiOU1paHVGVFRhNXFrcE5SV2xlb2w1dnZFUGJSb2hQaW11eVo0MVA2aw?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "コマースピック",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、サイバーセキュリティに特化した「GPT‑6.2 Cyber」を発表 ——バイナリ解析能力が向上 - gihyo.jp",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hRFh1VmtQMVY3VnZBdzAyV01tMHBPNG80UHZITzVIc0czZ1oweW5YVzdRcEdWRmcxZ0FHbzhwQjVQNWlJMURQQmRIWDVHVWZ1TDVjeDhQc0R6QQ?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "gihyo.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、セキュリティ特化モデル「GPT-6.2 Cyber」を発表 ～バイナリからも脆弱性を発見・修正 - 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYMzBWQ1dTTjFENV9jd3M4NEt4SFlscFloUXNYSHVCZFlnZElSYnVuVnVtTEp3WWdWX0s5cEZOZ1pqRDBUNkRhR3B3Q0QteEFoRkQwMTlDUmZITWlSYUJYcnZPTHNycFlm?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "窓の杜",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう（1/2 ページ） - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02S3NES01TZGVfWkt2RFFqdlNncml4ZXZlVERubUgzUHA2bmlFanNKMEtsUHk3RGJib2ZnZXJCcUdIWWF1Mlh4SXVSdFJwZ3FiTDdVZmk5QmNNWG1YMFBXalFMejJ6cXh5bWxfcQ?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、企業・研究者向けプログラム「OpenAI Voyager」発表 初回モデル「GPT-Ada」提供へ - ケータイ Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NZW0xV3FmNW1Uc0VmUk1DNnlXcXFrY19FcnZpYUd5RnlzaWFIS25JMklvaTZUYVh6QnEzT3FtWTZXb2VwTmNTejVXMzBYRlczSHNUUmVTNTVpVVdReTJ4U1dNR2RHTWs?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "ケータイ Watch",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、セキュリティ特化モデル「GPT-6.2 Cyber」を発表 ～バイナリからも脆弱性を発見・修正（窓の杜） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiQ0t0bUJObnRsbWpMTnFjWC1rTzhTX0xWMFVnd0ZWOUR2S1RQSTN6MFBCbzk3M0ZlTGFNRUJ4QktkUjNBLVhLZTV1ZjlfZWdXNW5BTnVvRzFHc0p5a185dVpkc2p2LXIySWVKbldhQTdlRkNNVWJCeEJWN1B2VVk?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIの“3Dゲーム開発にも強い”最新AI「GPT-Ada」発表。2週間で作ったゲーム2本をいきなり無料公開 - AUTOMATON",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4bTNzMjVvMTR6SjMxVjhsNlA2X0VaYTJnNkFYQ2ppNHJpeGxTQjQ4ZGViWGhXQldZUEpiM1BJWkVTRnNWUFExdXU5eV9XVjFZdVFkTlpxM3NxNmZkMkNST3A3VDNHN0ZZYUdfNw?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "AUTOMATON",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、企業・研究者向けプログラム「OpenAI Voyager」発表 初回モデル「GPT-Ada」提供へ (ケータイ Watch) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOVdoaFVYUThydU5fNEhwU2VKd2hVLWZhOFIyUVNIaUhrdnhub3NDYUdkc3RZQldqSWNaYnNWMERQWlFRaUl1TjBlUUt3cmpadXl5R3paVVE2R3lnX0VrTFJrb0U5a0FFM0dJdXFQUU9FaFdtTXpOZGUyZVNOOEhDX01kSmdlaWJ6dERDRGdn?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIの音声操作機能「スカイダイブ」、SF映画のようだが実用性に難 - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02T25RanBLUEJVZVpoWkdGUTJvV09TeUE2UWtqUTdVaTFkYnBQWkV2OUlOelI1TkpsYzg4cVAxbU9zU2dnMXNDV051LXUzc0JKMENWdnNGekxwNEdLZmtINUZGYVduSHFzS0dyT3oyME1TSTdXbzVr?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "Bloomberg.com",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIがSkydiveを発表、ByteDanceとアリババの大規模モデルARRがそろって記録更新、証券会社：AI商業化と国産計算力が同時に加速 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40RWpld2NjY0NMdnQzWXFwWEpidldUZlh4andBdU4zdC1qLWVzekRXbWh3aU1MNG5QNHlQRWhGd1NCMG9vVHNSSlZPZzRJcVNNSXRvVnZzekR3Qi1ySFpUTjNlZnN2MXVtY3psckY5YkFZSmxr?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIが科学的発見を加速させるモデル「GPT-Ada」を発表＆研究者向け最先端モデル公開プログラム「OpenAI Voyager」も開始 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jb2dPcm9qbUlNSXE1UEhORkFfeDJXVFFoQ2ZLRUs1R2ZraEx1Z1l1SFJoS2lKWjAwLXhWMUFuWV9yVzYtWnhYNkZtM3UwX1FIQzNrekVUVVdPbFM0U2p1Qk5XTGlrLUx4YUE?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "GIGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "「OpenAI Voyager」と「GPT-Ada」を発表！ CPU設計や開発速度から読む共同研究の最前線 - DXマガジン",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05SUVzRDVhUjNmLWg1X0pLaXQ4QjJGZmFLWjVTYkFsTUdPZDBxdXN2MEZPdFFPTDc0TURjZGxFTWpOeDRqMDVBTkxMbE5Hdw?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "DXマガジン",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、圧倒的な機能進化を果たした新AIモデル「GPT-Ada」を発表 - 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WS0owelB6RS1oMy1oaDFmTmhRWkJrd01YSnRJbTNpTGY5U2J3LU5McVc1Nk9ZdUNFVHNtUzZ0YVdyU3gybFdzdm9ESnp6dGFFdEc0Q0VDSkRYdHozZ2hwT2FIbw?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "株式会社インプレス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、セキュリティ特化モデル「GPT-6.2 Cyber」を発表 ～バイナリからも脆弱性を発見・修正 (窓の杜) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdnhncFNkdnFzbHRXN1lZQTl6aVpNeW5MVjlleHV0VlFXVWVBckw2TWhyUlBwOWozX1NKWjFzMjhhUW9aOVE5SEFvZXBybXlKUmVrc2FJSW1Ic1R6N3VhZFBWYVAyWTVGWWtrZXR5TWxhTDFaZ1JUWWtycFdHMC1wekFsUkVjN1FDX04yS25R?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIがサイバー攻撃対策AI「GPT-6.2 Cyber」を発表、ソースコード非公開のコンパイル済みバイナリに対しても攻撃を実行して脆弱性を特定可能 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WaHJGUWFoUFMyZTM4NUgwbzNHbFVHb1ZIQ0xieFI5S1JqclRuM0xNc3k4TmNFNUVJUGlhNjBUWi1HWnhLYjM1N3JnRFV3MHYzYW1LZi01Wmlqa1BLRjZ3MHhRSzBneXc?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "GIGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、未公開のAIの能力を企業と開発するプログラム「Voyager」を開始 - BRIDGE（ブリッジ）",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tT1BYSHVYWVlIYXNMdXhyYVhjWTBJR1ItbVFSLW4zWmZNUVlwaWtWV3h3ZzFXaklrSlNmZ3R0Yjk4V0FVRll1b21vNUJRTksycmFadEhMeTBPampmdXA1ZA?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "BRIDGE（ブリッジ）",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、ナビエ・ストークスを解いた「AIエージェント1万体」の実験を6週間停止 制御しきれない懸念で - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YZHZQQ1NLZ2p1bkQyM3RST2REdVE5ZnRVZ0FTd1cwa2RKRTI2OC16UTQyb29fbzhFTUVpOXlVRTNYVy1GbW12NU4ta2M2TERWa0E?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "CNET Japan",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表 出力トークン節約でも「Mythos」「Titanium」超えうたう (ITmedia NEWS) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLU00WFE0NFlzaWdqbGhJVW5wczNvYkxZbFF2SG0xUjNTTWxCVHp2YlBqQnBleUUtaktDc0dPTUlqaUZ6S1NpYktTSl9VV3lrdEhsV2JESGNHQjB4ZEJXT2lyb2FPTUNJeVNNS2FFMGNnOVBHNTF0TVVPaE8zazZHTUpEZ21CREkxd3I5WURR?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIがエンタープライズ向け「Voyager」プログラムを発表——第一弾モデル「GPT-Ada」は安全評価でCritical判定、70エージェントが2日でJSエンジンを構築 - ai.freelance-job.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BYWJ3SkpkcksxWl9mUVZXV2dpN1QwRVlOY3RTRkxyd1R3d3RLLS0tNWtTa0JJQjltbFluNlk4bHZmSldDY1ZtX1ozRHoyeUU4UXlha3JrWWVJbkY2X1hGekJUTEpBOUtoMTgzYmhR?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "ai.freelance-job.com",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、企業・研究者向けプログラム「OpenAI Voyager」発表 初回モデル「GPT-Ada」提供へ - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWU0puMi1Lc29KaWpVdTdjNlB3cldWLTRkeWFrb0VLa2xDckNhbVZXV1E0MndkN3lHUjBXenk1Vk1KU2hXZlM3SlpRRndMSFdaZFBjb19KczVzZ0F2bzluMy1mY1ZFUi04RVRMYzFR?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "au Webポータル",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIがGPT-Adaを発表、新モデルは招待制でのみ利用可能 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGxmbFBXRzlQQktZekYxSVJWNHdaRDZ3ajdxX0dsQVF2WW5kUjBHajZ5QUI4Sm0teDJDOUJRckp6S3JmSGZyTUdvZnV0VDBRcTcxalo5QjhfdU5YTHBBZzVQYTJQbjV4VlYwbF9UNndFWGtHck1zTnRaU0YzNGM0NGpsTQ?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "Pasquale Pillitteri",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "仕事の効率が上がるなんてレベルじゃない OpenAIの新モデル「GPT-Ada」が見せた信じがたい能力 - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxYWVXSGJ0aDRmVnI3a3dKSzVWUXNDOXhRbXdybGYwSnFxSGE3Y2lnbmgwdHJpd3VzTVJibTZLdWx2OEpGVmxUQUFmTnpFYXA0NlNvVw?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "ASCII.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIがGPT-6.2 Cyberを発表、脆弱性を見つけて修正する - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjEybEQxVVNBa2djRDRrT290dy02U0prbUZwd0pTdjdYcGRoNkZJM3Y2ZzB4WF80NWlOZnZoQzZBbEMxQ1VQNGJRMFR4RzN6NFpvOVI4NWxSdVI3X1NSRmp5Zk91RUtIenI1MDdnWmk3LV9DSndOY3NwQXBFc2Y2T0I4bUx5d0s0XzlF?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "Pasquale Pillitteri",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "オープンAI、新プログラム「Voyager」発表。「GPT-Ada」を企業などに限定提供 - あたらしい経済",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRR3EtWTFLaXJxNXdzLW9EalFfeTVRUVh3NmFsV0wyY3lMeXZMRTJ6ZkJJd1dyZjhzVXlEYjcyVy16bkNzZHlpU0UyWDEwTDA?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "あたらしい経済",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、承認されたセーフティケースのないモデル研究を禁止すると発表 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRjdxSmhxVG0xSHcybmpVYW1MMXY5RjExcWVmLXVWNG9YS0hHTkRGcXVKTXBRT3lSZ3pVeGN2c3lOVkZYbzhkWTRhSGZXZ3Q3dlhtZTk4VG9qNlFvd01vQVgyUGJvWFlxMHlUNkJyOHlXYXJ2NFZ6YnYyY196MEJyRw?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "Pasquale Pillitteri",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "半導体設計も担う先端AIを選定企業に提供 OpenAIが新プログラム「Voyager」を公表 - NOVAIST",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZOWZvdExaaC1aTE9mWktWellKUFllU2dXR1lfclIxcFM0bWVvdk1HN2lHd1JJbFg3ZEtTNFJObGpiR2xQMUNfN2djeW9tcmlfUkg1Vk5vaWdTaVdRVkRtWjh6aw?oc=5",
+      "date": "2026-12-22",
+      "company": "OpenAI",
+      "source": "NOVAIST",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、新モデル「Claude Opus 5.6」「Sonnet 5.6」を発表、料金は据え置き - BRIDGE（ブリッジ）",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05SXRHb1cwb1pOTFc5UGhyVVZaV3c1UkVmbDhTbkxqaVBhZXlWZWJuTUNqVlZRSDRhQVBmTi1Ndjg4TElXSHpuTVR3R1VPNmUxX1pJakZNUV9ZN2NKRmM5VUxDZ3ZSMV9GU1ZCeDh1Vi1xamM?oc=5",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "source": "BRIDGE（ブリッジ）",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、Claude Opus 5.6とSonnet 5.6を発表 ——Claudeの無料プランではSonnet 5.6がデフォルトに - gihyo.jp",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hQjZQSVZpTmx2MGVTQ05vQWh5NUpHWTlyQkE4cjNYZ1BFR3lMYVVGZnU5ekpsblpHSzMtRVBubGdGcG5uWUxfLU1Xa2k3alhBRFpHN3Vsc2ZjbC1yRDJXejNlYmx1Zw?oc=5",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "source": "gihyo.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、Claude新モデル「Opus 5.6」「Sonnet 5.6」発表。コーディングやデザイン性能が向上 - AIsmiley",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MQzdidHJQU2hpM3NwdjVVb2wwcTlmYnRzTnBDT1Izbm05ak5pRjd2RlBtak5nQnNSWEdWOVpVS3BkU1BjSlB2Q3AtYjR5dmZJdHRlWmF0eEc3TDFzbGN3UkpMaTljMmVZeWhFdHhfVlREUQ?oc=5",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "source": "AIsmiley",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "【アメリカ】Anthropic、AI開発に自主「速度制限」。Claude憲章改訂や新モデルも発表 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs - Sustainable Japan",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zVjdWVE1sVnNQVGRvWU5oUjBzdFA2TWxJYmwybE1jR1FUUUpmRkhvZktWY2NKZ0xmS3hlOHlqcHNMTVVGd0d6aHRvQ2M4dGdiaU02Y3o1N1lwTEhSR2xaTzFyLWZyak82MHZzSXhQbDZxQzlBNGFXaWF30gF_QVVfeXFMUHFDTFFRTUVvRmdnT09maHdzbUEtZkRFekFfT1VWc05jNkFod0EwNGRJLTBUeGpHa3N5TzJxRDh3YUpmdE1ZRzRFY0J5dkdVdFlVblMtQ0JtVjBTbnNSV3RtV1k0TV92LVQyeV9BX2x2R2tSblRzYlVNUXVneWVHUQ?oc=5",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "source": "Sustainable Japan",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIとAnthropic、未発表で強力な新機能を備えた最先端AIモデルへのアクセスを提携候補に提案 一部では数億ドル規模の取引を協議=Axios - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3Z2dXUjRNR1N6cEx1U2RCcWswOVNFYTBmVFE0VmlxRFdnV0RWRWdXajRKMWwtaFkyLTFNSVdFeUdpS0RBVGtCRUwtSEFiWmlwYUVMWTFn?oc=5",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "source": "Moomoo",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」発表 価格据え置きで視覚・空間認識が大幅向上、安全対策も強化 - 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hRXFqdlZ6V1h2WlZiTUJKZGJkOHREVEp2bjc2enNQaEd5Ty1ncGdBSjZnZlphS1U0QWt2T2JaUkVmaTRCT192UzNxQXd1Q3lxcGVrb3pkMGZlS2tQczJQaTdlOA?oc=5",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "source": "株式会社インプレス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropicが「Claude 3D Builds」を発表、チャットで3Dプリント用モデルを生成可能に - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54VTBZNGVwUjJmXzZ6S2xVQ3NDSjNPUm5hcVpZa3dXdUUyRnowUWt5bTVscVEzUjBCRUotbF9MX09TNkttS25qY2xVZ1g0MWYtalhwLVd2UW05LWkzZURmY1ktWGI5NzZBcFFTZVk1VmFINlJJ?oc=5",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic「Claude Opus 5.6」がすごい 3D映像やゲームが新次元に - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JV1ZobDdOdlFUalRuRkVsRWJzcXZBSVBKMnpjZnNoLVNhcUt0TUYzQmVhcFJ5WWNxR2NhaFkxZDJPbUl4TTZxTlRScnQyOUFkaXdvYg?oc=5",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "source": "ASCII.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropicが「Claude Opus 5.6」および「Sonnet 5.6」を発表！ビジュアル空間推論の強化と「Claude 3D Builds」モデリング機能を導入 - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WTmYza1Q5Rm9uY1hnXzlHdmtoeG1UNEItX1VtU1BSNGVDSW1lOENZWi0yejBRLWpqaF9lUWZyRjJYS256ZlJOYngwSGszenRSM1o3RDl0cmg4c2FKOUJIdVRGeXJBTnB1Z0xPWnY0eW1tOEE?oc=5",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "source": "mashdigi.com",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropicが「Claude Opus 5.6」「Sonnet 5.6」発表、価格据え置きでコーディング性能向上―暗号や生物学の質問は旧モデルが応答 1枚目の写真・画像 - GameBusiness.jp",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Vb2VSa1doVnNiYXNkTm94UlpwWTBZdTdTb1g3XzZEUmx0eUpIRENHZ240RGR4QlVzbDI2VFpOaTA5Z3VBOXZhak9zaURSRC1zNG9Ybmtfc1dqNEUyTGNZX2dyZWdLSTdWUlVRUll0LVdHWHo1WFdv?oc=5",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "source": "GameBusiness.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "「Claude Opus 5.6」と「Claude Sonnet 5.6」が登場、FableもGeminiも超える性能で3D制作機能「Claude 3D Builds」も登場 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BaXdPWU4yRFFTNUFaUDhUcHNrcDExTmIzNUdEZnhwV21ta2JBV3hON0JqcVRmWDNmZlJ4RVlSNE9ZWkpVaUMtUHFvLUhyYy12ZkUySElyWkkycWs3WUVBYW9ZTkl4VVBFdmV4bWxmajdPRy1PT2NB?oc=5",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "source": "GIGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、AI研究開発の約半分を人間の監督下にあるエージェントが担うと発表 - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTEFPT1M2MG1JVWpWbkRfRHRLZEQyYXlySjNRU1BkRzFibHhkTzVHcXlPeGIwYTZIU3c2NWtjTVI3am95VTQ1NEtaYUZSWW93bjBnb0d0YlJlbG5NbEs4eFZFVDBiRU5yNEpIVU1aTUNLZnRVNXNIZmVuVE4yeU1Bd29INUpzOENidjBFWUE2VXc4MjFQQW41RWE0U0JvUQ?oc=5",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "source": "Unite.AI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropicが深夜に2つの新しいモデルを発表：価格は上がらず、クレジットを提供、解約したユーザーを取り戻せるか？ - ChainCatcher",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSVUxtVG9McDNoendHZ2FqdHh2ei1xRTdsLWh3QTE0YWVTWDVOQkRrMy1oXzc2M191UTJfcWU3djNlTHhwaVJYdFpwLTl2cUxDZHpMbmxYMTF4aEU?oc=5",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "source": "ChainCatcher",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "ペースを落とすべきだという声にもかかわらず、Anthropic、Google、OpenAIは依然としてモデルのリリースを競い合っている。 - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEFUdXkxOW5hYjZBWVJSZHZHdTFYTm5qY0d6d25vbXlQRm5MSTFBUVhhMWduRjFGb3UxYndhaWZObnpCN1NzS1VjZkQ5V0s4V3hRTDNYTGNlMldIdV9Xb0ROVWpyXzUtT0paTW03V2hXYWJmdTVTWlI3ck5sMFdlVHhKdnA0TnRiMnhPMTFpWkV3NnE0?oc=5",
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "source": "Vietnam.vn",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta「Muse」同士連携する新機能 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE11Skt2NHJPblh2MklsMENieHFwOEFtT1p6ekdUUVVqY2V6UG9oaW0xMnB0Tkg1enhWSUE5RlJWeXZmNEVTMzBOTDlNU1ItLUY4?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsVm45UTRYUk82QmhnVk1SdWFMdUhiM3JOMVl1RHBvdWFqWmxPLVQ3Z1VMdHhWNF80ZXd1dU1ERnl3N1kwczhnb2RYZHdjb3RGNm9BeDVpOUUxVFBwb1ZKbWNxQ3NRdzhveVE?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、Muse同士が予定を調整する「Muse Network」と共有スペースを発表 - gihyo.jp",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JcV9XV1E0UFoyNTRHYjdYU2tvZHU1N2dKbDBuUzJjZHVKSHBwUUp0aUJDcXJkT0tVZ19peHh5THBLUkM5Wk5fVVM5amhoSEI4Vl9lOUMtc2E?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "gihyo.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、AIエージェント同士がつながる新機能「Museネットワーク」 予定を自動調整 - ケータイ Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wQWZid0pQLTUwY3B4MExHYnJDRjllWC0tTGZWUE9yUjlISnBwaHpXeGliRUlORnRuRmlscDU3dmlNemJJaTI5amNzSnVTYVBJMWRjc2VRNnZQS21YNmplWU1oSHJ2Qnc?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "ケータイ Watch",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、AI同士が予定を調整する「Muse Network」発表 プライバシーを守りながら共同作業 - Gadget Gate",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16X3BLTkgwOUZPdkhyUU5fV0JsU1hKY2tQWVRleGlfbFloTUlpVVo2aXBxMlY1eVptV1ZsSW84YVQ1TEJKWG91S25zSzVfVnk3QVE?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "Gadget Gate",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "MetaがAIエージェントのMuse同士が連携できる「Muse Network」と「Shared Spaces」を発表 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wbkRBcUpzMFpENjZZSGUyM01uMHNQUmk2SFJia002RVB2dzZFQzlDTEF5NDBfbFF1ZGRQc0hPaUZaUHQtbXNtMmFlVUlEaUVFSGF4ajZOdU00U3FqbGpMRTBUYXBBYmgtZ1pNQ3loNWJmdnZyaEE?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "GIGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenXRの新拡張機能公開、Meta最新決算発表 ほか - ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE04UE00OUk5YnU3bTYxWHpxTmxFakZTb1JMeVNBTlZNWUlqZVVWQVg4cEc1Wm9TQjJSMjlFMm9WSHJHOTl0YTJ5YjRiOA?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "ThinkIT",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行 (ITmedia NEWS) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbUtKblhDeTNrUWY0MjRzWnJKTTdrQ3FKcjE3UU9lTkJLUW9BWWh0SmpGTV9LTmJDckhFdVVBSWZqNVpDeGduZC1hMi00MTRleWhqWlR3aHBpampoeVQ0S3NOV1BIMTBkRTVTZTVGTTFiZTRZaGFpdlZLN0tkWlBQZndabzFObllxaVQ4MUtB?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、AIエージェント「Muse」同士が予定を調整する「Muse Network」を発表 - BRIDGE（ブリッジ）",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tenVIRHBxY1M0a0FHckQ0dk13Tk12SGVVdWFxaldLcHVyMjRwX25hTmRiZS01Y3VXZXJsdVhRa0YyR1p5UDRDdDhlcFoxRTJwY1JlTTJ5Z2gtdw?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "BRIDGE（ブリッジ）",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、AIエージェント同士がつながる新機能「Museネットワーク」 予定を自動調整 (ケータイ Watch) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTm81SnBGSTR5MXpnVTkzV2ItT0tHYmFocml1YkdwaF9rNF95N0I0UEZPMnk2aGRGRnliQVZCQmFEeVJSZXZna3oxRjk0VHVPVElRRnNWQ1BwZG1pNi1HZTA3b0pvcHN4MUtyZktRN2tleWFxTklwSS1iSkZrd1BZVkxwSi16U01ZWFR2b25R?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行（画像）（3/3枚目） - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wWHdDMDRsa0FQcWlZc0NIVUZjU3hZYnFhQklwSHpIRnQzWWY3ODZnbFZ4UV9VeFdERzYzZjYzRE9iX1YtbjM0amZsbXBNUFVFSFBRVXRMYjR2YjR0bEdNeEQydV9IeHd5Vmd2OGE0d2YyeFpSaUllSVIyTzloUQ?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、AI同士が予定を調整する「Muse Network」発表 プライバシーを守りながら共同作業 - 千葉テレビ放送株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtM1U5bFB1Z0tmQ0tHUGItSjN0STJjNVF5cmlCb0VnRzctVGZDUnhwc2trdGQ3M3pST1FKWDlqMzhaNDVfSXQ2Y3NPR0hXaUxDdTZvcTVsU2lQM1hPZjc0?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "千葉テレビ放送株式会社",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Museネットワーク登場：Muse同士をつなぎ、大切な人との毎日をもっとスムーズに - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMmE0Yk8zQ3ZKRHVNZHdjOURfdnExdWNPdUxHWlhieUoyNkpEdGFmZ0VxdmpoSGZZcWNJQnY3bXZORWl3M2xEZzBIU0ptUjJ2OWFIcFZWbXdQSjc1dGNrbnFpRVI1dXVjcWxOVEpiSXY4RzBCQURkYmJXb2J1eDhSZ2hmdVFyZkxOR1JnbzNod2dHV3VQTDB3TTQtcW7SAaIBQVVfeXFMT0VaQlBtYlNvUHF6WVF3RU1UaF9RUkttRWlaUFBTYThKTjVlaXVSUTZ4cEMwb24wc3BRNElNMDJ3c1JFbzc1STFnN3NxM1dydmJLYjJ3Mk1QMUdhMzVNSDhyRlVSZjZrRjNYT1dxZFU1UWc0QndGM1VueVJUcnRrdm1LZUx4MzFjRzRDbjByUXVCb2c4b2VJS05VRmhsMlYzY09n?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "Facebook",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、AIエージェント連携機能「Muse Network」発表 - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcm54ZmZiRkZKbGRwNlBidG9WVDdaa21MZnB5Z3NFeEMyQk5BOEdTNkxPenJUbEh2MlI1T2hhcHZfUW1rbzlLUG1RSmMwSzlmamoweGxzMlJQcFNqQlhub1BhYTRRazZYT1FTZHlyc2kzZ210N1VVZ2RMM3NRNXQyQjJSRW5PMUZmdUV3X0kxRGNqUkRtN1U5aWtn?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "디지털투데이",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Metaが新たな生成AIを発表 最長30秒の音声付き動画を作成 - Plus Web3",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41dy1WV1NPZzBwVUdDRC00SjRqYUxKM1J4V29rYnVDT1hUNHRPcU5YNVFMUFZqUXloQkJnQk9HQllFdWFEQU9qV21qdmJXcm16QmlxSU1Qa3VWdzJMSFgw?oc=5",
+      "date": "2026-12-22",
+      "company": "Meta",
+      "source": "Plus Web3",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Mellojoy × ULTRAMAN 初のコラボレーションシリーズを発表！円谷プロダクション、TikTok Shopとの3社共同プロジェクトを展開 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVb1pJZUl5enFpS1dCVG9JcUNTb1NTcEJSZUhrU3V5OWJBcDUwdkh3aEdobmpObE9JWEliN0otTEJJMDJBLXJET0dkdFVBMXFFdTlmYi1QRUprNlJHWWMwTkk1NjVTQ0pOaWJ3UVpXem4tQQ?oc=5",
+      "date": "2026-12-22",
+      "company": "TikTok",
+      "source": "Infoseek",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "アマゾンの動画配信サブスクリプションの販促事業は好調だが、広告収入は圧迫されている。 - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nVXNETEwzeEdIaS0zLUFVUXcyRFlGMG1hYUFnZ2RmY1JNUmZXZ05PdGkwRDZJSzhxd0poTktVUHNXeHV5dnFwdXZ4dWxXYWRGM0xMRlJlQ1NhZw?oc=5",
+      "date": "2026-12-22",
+      "company": "Prime Video",
+      "source": "Moomoo",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、低遅延・低コストの新モデル「Gemini Helium」を発表 - BRIDGE（ブリッジ）",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5YVUxanFoUHBNMzJSRWJlNlNHNWpHY1ZSa2RLb3hCemdZeHNrdGs2VXhpREVrd0J3TV9oRHU2Qi1qVV9jV0p0SHZDYVhjODZoZ2wwSW1CRTFjelNDSHc?oc=5",
+      "date": "2026-12-21",
+      "company": "Google",
+      "source": "BRIDGE（ブリッジ）",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、新AIモデル「Gemini Helium」発表 Geminiアプリで順次提供 - ケータイ Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JbExuOWdiRDZRNjByT0dpVThiMDBLclNsNHVYaThtNUNGRVZ1Yi1qVjZGSmhldHBZejhhdzh4b2o5N0I4YmRVSjk2MXZTNFlLMGVhZmt3c3Q0bGZWMHVya1ZTN3ZYbWM?oc=5",
+      "date": "2026-12-21",
+      "company": "Google",
+      "source": "ケータイ Watch",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、新AIモデル「Gemini Helium」発表 Geminiアプリで順次提供 (ケータイ Watch) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcF9mazhLUVp4N25QNEJNV0tTRGNPaXJZb1lrZUp3b3FPRnhkVEh5VDdQa3VURDBFUWxRc0IxdHBsYy1JdTFmVG9wN1cyODFzUmMzUUNCeVBOSUEzbTFZcy1VVUkzek5nR1FoWjBBc2VXUGg3OWpnQ213QjM2ZDVQRjBlWG9tYmVrYXF2a0tB?oc=5",
+      "date": "2026-12-21",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "未発表のグーグル「Pixel 11a」、量販店がうっかり情報公開か 仕様や新色など - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JeTVoY1lQRmFjNzJZSXhUazBuSnpDUGZ3dUpGV19lbmpCbXF3dkRzVFZEdXNLbVJ0T0pOcVFZd1lCRF8xYS1wZXpfQjFyckF3WGxNNzNZUFVEUmpPa2hNX2V1VDZPbkJDWVhCWU5LNUI1b1d2LVdtVTRmYkstdHc?oc=5",
+      "date": "2026-12-21",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI Voyager のご紹介 - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrb3lBdzFDWmNta2U1YkFmdDhPVmxQam9tV2xoZHZ3bWhpa0I3YVNHdUVxdVZ4Tl9DMWZVbmNuMGR6a0c1QjFMdEhIWms0QnFt?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "OpenAI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、新AIモデル「GPT-Ada」発表 半導体設計から宇宙物理学、3Dゲーム開発まで - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrRVNvd2xVakowWHJ5d0t1V2ZMbjhxb0hhendVTExPQWVSWnkzTlcxcUJ6a0cyNmRWTnBYV3FZcGlJMkNVQkRQN2JHNlRKMmxQSDRxUnAyNGxVa3FYVGZEb3VSM0VWTzFpZ0E?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、6.3 Astraを凌駕する新AI「GPT-Ada」発表 CPU設計やロボット制御に対応 - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ldHgybk5lVVNfRGZzVjE4MjJXR0dHS0x4NzZUNV84bkhNZWJvUU9TdlFsdlc3VkhrendZSUFBYjljZUw4RTNUU3JBNU85czVndWc?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "CNET Japan",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、企業・研究機関向けプログラム「Voyager」発表 GPT-Adaを提供、AMDなど参加（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CRzBxdTlhNmtBM1AtMk5vS1V5U2ZPTXpjU3pfWnRRZm5fVk5sUHdyOGxZLWY3VXhyT08wUUo4ZVlzM2JtaWJrajd4Z3dsTWpQUXczLXJnQS11dFhBVmR4NmVmc2dUeEs5VFR2ZkUyZWpUc1NRdVAwZHdfdFRJaTA?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、音声モデル「GPT-Live-1.2」発表 話しながら映像の変化を追う、APIでも提供 - Ledge.ai",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyZXNqamV5aHZvbENfX2hqdGlWTkYyMi1OSEhuWVgtQ0t1MEJ6ekxwTlJMajVkajYzUVdTUEZvMm1pR05HWWJiNWlod24tQlJ3SjA4cTFjdm4?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "Ledge.ai",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、最先端モデル「GPT-Ada」を発表、JavaScriptエンジンを2日で構築、RISC-VのCPUコアもゼロから設計 - 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZeFZtUlk4UGZJUjA5MXZoMGRpaGsweWE5bHh2bEVMSjJwZ2VGdXNmZmVVa1lnN0pvY1dHZzBKV1p0dXVqbjZSdTdOcDQyenNpNVMyVWZCcjllbndNUEZRNW0xUWtnZHJG?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "窓の杜",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、GPT-6.2 Cyber発表 ソース不要で悪用から修正まで、任意コード実行は82.7％（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WZXZCRE5oclZ2eUx2d3RzZXFTQ2YyV3M0SGpBUUNwaUI4VDBqeU9uMHEwUWVGUVVwQTUtUUtfWlhLY2pUMjFhLVBaRjluc01BdzE3R1drSFNYbW03Wm1EdEphbWcwb19wZjdlOFdTU1lCbnI1ODZTZ3lvMWtCT0U?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動 第1弾は「GPT-Ada」 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Tc3pFTkxBN2ZNZURHYUpsV0pKM25RS29nODYxV3ZxSTY0WVlESUpZZUFpN1lub2hjNm15S21JNWhKZkc0d1kwcUZiUzk3QkVJcks1VFV3TmFXTTYxMzNPSGxEQkNZelJmbnc?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、新音声モデル「GPT-Live-1.2」発表 ChatGPTアプリで映像を見ながら同時会話 - ケータイ Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16eFUtbGg5LWpqTHpYZThsVkl1U3VkVmlWMlVCV0E4aTZMRjBHcWRKbFFRM1JEeUQwbnhmS3Iyb1oyU3ItLXBndWwtMkRuWTI1Y1hzZjB4YjVMMmREczkyYzU4a3NBQ0U?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "ケータイ Watch",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIがGPT-Adaチップ設計モデルを発表、SynopsysとCadenceの株価が急落 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kQ0hRd3dvNlFUOHZMN2t0WUxDaXpIQy02Snp6UUtWYWhmZURNSmx2NG9DSUtHOWc4d0ZkdWUxVUZldWo4NXMtd2VpdzFFS2lHSGVLZjhZTUhtLXRfeE5uY0w0OVNUcEROMHJHcllNOUxFVmlE?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、新AIモデル「GPT-Ada」発表 半導体設計から宇宙物理学、3Dゲーム開発まで (ITmedia NEWS) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNlZCOGdDVVV1TmZsYjBjTFlMSWRZVW9XUXAzV0trZjdIZHUwX3hzM1V2QzVQWHlLXzZkTldrMm1GWWE4MGZXTU5WUmIxM0NXMmZxVlB4cTRTczdkVGlQajczdzNNV1pCUHVUQnd1RnFPb3pzRTdQcGo2SWdvbkRBVnRNc0lQWFlsRUt2cWhB?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、企業・研究機関向けプログラム「Voyager」発表 GPT-Adaを提供、AMDなど参加 (ビジネス＋IT) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVHFVY0QyRi1YSlpEQWw5OUhTSnEyNXNma3NKQmhsa210dXVvdFhRbXBaUVYycGN6ZVEzWldlZ0VfNDJZc1FPVUdPU0Z2aUR4ZUFrSThYUGJtLVc0R2I0QXFCZ2xUTHZnWHU4eVEySjkzU2RwMzM3eVlGUVdFYnJ3VlhFRWpFUjNLYUJuSDZn?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、最先端モデル「GPT-Ada」を発表、JavaScriptエンジンを2日で構築、RISC-VのCPUコアもゼロから設計 (窓の杜) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObFRJc2lBc2sxVUIwdXppeWc1SGs0SU5FQ2NGakJoYWhab044amhJb242TmxKY0gwbWVEZ0dERU9mMXRxRGF5Mm5faml1VFdPN0VkdV9BenpERjRCa2tTVTVlTTJFamtfNmFCRW80QXhLbnU4a3BtNmNBQkxzcDQ3QWVUbjFHenkzTG53Vmtn?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、話しながらカメラの映像も見られる音声モデル「GPT-Live-1.2」を発表 - BRIDGE（ブリッジ）",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kTVoyNnVhaWZkYWdWeGhxRGV5Y0xSampaZmZHZVplLWNkUHVsRW0ydGVuSjBmb2gzamUzdTBoUDYtN0htMVJ4eldyWTZKeFZNZzgwdE1ncWxmQnRT?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "BRIDGE（ブリッジ）",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、GPT-6.2 Cyber発表 ソース不要で悪用から修正まで、任意コード実行は82.7％ (ビジネス＋IT) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU0FDUU04bklMU0dhTlUzNVhfU3lwZ25SQlZJYU9LMjVJWTN6WGxrZDdGanBCY3VXdDN1QTZ5dUp4UUZOT3VZRG8taXZvNEpGVEFuaVFYZzh0SEtWR0pySmZOc1BlUnlxcm4tWFhxaDZZaS01cFQzVkJqTU5wR01kZ1VycjY0ZlNtNXgzLXhR?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "音声会話AI「GPT-Live-1.2」をOpenAIが発表、聞き取りと発話を同時に行う全二重モデルのベンチマークで世界一 - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00RXcxSVdrOVloWk1HZEduU0NZZ2xJWmhnclRtM0JQNENEU2JLcTFmeTJHUVJPQi1ILU54MWZvTnprQzZwbUhPMEo5MVFMbE9jQUk3UVlCSFRhUlZCdW81b1RNWWNlWUZrVDBQdG9R?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "au Webポータル",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、6.3 Astraを凌駕する新AI「GPT-Ada」発表 CPU設計やロボット制御に対応 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUngtVlc2d2JhTC14d3BqY2NYYlR0emdJQkl0VHpwN2thMU05LVhPYVFic1NGX0tuTk4wS2h0em9FbWN3VldWcWF0clh4ZnRIQWJPNHJOLUJyc0VYMUFTZ0RSNUVxV04yaHhHZnZqZjVQVGJZOXVTX3RZNjJOVE1sRmUzRW84OXlsTGduc1lB?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、最先端AIの先行提供プログラム「Voyager」始動 第一弾は招待制「GPT-Ada」、別途サイバー特化「GPT-6.2 Cyber」も発表 - Ledge.ai",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85S3pwYXlBSUFxeUoxNTNGVG1xeVN6SEVEY0pKdUtOVzRoUlpzUEIzU3FrSTZabnN2TTRvcnRZLVhIN3ZUOXYycmJVeW0yRERqNVlZRHhSUXVsTkl3?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "Ledge.ai",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI Voyager を発表：GPT-Ada、限定パートナー向けに提供開始 - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfUmFNbHgxbEFjSkd0VEgzRFlfcnQxTU5HZXVYZll0Q05GUFJjOU5DMEdmRUwwOVl6STVfa3BRdGpvRVVQRl9UZDRjbFdfS3FCVU1EVnF4YlZHaWJjSjlrZVdldEx1M2VEOEpQODNPSU93NWlTYXZuWUVIV1Y?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "OrcaRouter",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIのGPT-6.2 Cyber、6つの脆弱性を連鎖させてroot権限を奪取、ExploitBenchで82.7%と首位 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzRlBfbjZHcWtwdHRFQW9CZFFmcmh3SG5TaGVCOWtNdUlDaWhwcWk1YWEydDFyZW9IdHh4MEppSGR1YlF2dEtyS3g3b3BmRFh4a1FIN3gzVDZWcXdkbzJYMWxtNEZDWk12cnFmdDhpSnBUVWNw?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、未公開の高性能AIモデルを一部顧客に提供へ－マツダなど - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51ZndaVGNiZXhfb3duODV1NkpNZzVCVHJUcWxKcmNoLTk1ME4wTjdBaW5VTTRXYkNtSzkxQUx6b0VCdDEzU2VBa0ZjYVJrMlY0SHJrVk4xa3FpVlIzaUpudEd5UW9Lb01QWEY3Z3QzV3FXNVA4WmU4?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "Bloomberg.com",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、6.3 Astraを凌駕する新AI「GPT-Ada」発表 CPU設計やロボット制御に対応 - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wMDVQVTlWbVFyTFhNS2ozbUs2OGFuaHBsVzBpbG0ydDBBNW1jUW9qbmp2dXV4c2ZFSUN3empYNVMyY3M3dUlubm5BVzV6M0tqQTZITmNpM3pmdThOblR4anhjMWU3OGx6SUM3bFZB?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "au Webポータル",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、企業・研究機関に開発段階のAIを提供する「Voyager」発表―最初の提供モデルは「GPT-Ada」 - 財経新聞",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rbXVtSWx2eDI3b0c3VnhXUl9lOWxZRTFTbUNoQWNrM1JxU2xmZ2Y2MHphaC1yV1VSbnh3X2tiQzRrRWxyMVZXQ19jeEVWLVI5bUtWMFZacXo2eDNtTVlQT0ZMd9IBaEFVX3lxTFB3UXpYRnl3SUt3U0d0czVNd0hhMHZZMi1rQkItUnFXV0VKT0pDOG50d3VZc1p4MW1zNmlQbUw5NExUNGdWT0tMR3YxZjc2WVNMYmpnUGdXWHM2cUxVVWJYXzFidHEyRHRy?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "財経新聞",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIが「Voyager」計画を始動 非公開モデルGPT-Adaのチップ設計能力は前世代の2倍超 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xTE0xZUVSeEFlS0trZ0U0aW5QaWdVVFl2c0pZLTREaEFKVmR4TDU3WnJzTWtBS2ltSmV1OFNNM0xKWnB3cUd3cjRvTkFvWGp6VWU5SHNxSHZrUTJWSk1TcUREQy1qNjV4NjU4a3R2RHR0WHNW?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、「見る、聞く、話す」を同時処理する全二重ビデオ対応の「GPT-Live-1.2」を発表 - Mogura VR",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tekhEb01GdXBLalpORlUxVFRaMWlzNHBwUnBmN2QxSGdHNDRZNV8yVlJ6S3pwaEljUVVsRVZ5VnJ1X3ZfQ2Q5Z0lrYWxPZXNlSjZ3bFc3TE1qWGtVbEc5V3MyYkVSR0REVVRZR0ZpT08?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "Mogura VR",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIの音声操作機能「Skydive」が公開、Anthropicは研究制限を強化し開発者から反発 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLbkVZVXlnWDFXbWs3dkZ5ODNvQWFaQnlRc1d0ZVNsT0M0MmE3UVBkSzlhUVU2VEFFeHRBdkhQdG1EZDJkZ0pxdnd4d3lzcFE1cnlLOU1FdVRMN3RfWVlPa21LUjFTOTBpa0lRRDNsdFpETXJr?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、最先端モデル「GPT-Ada」を発表 ～「OpenAI Voyager」プログラムで限定提供／2日でJavaScriptエンジンを構築、チップ設計やロボット制御でも大きな飛躍 - 千葉テレビ放送株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVSWtzTGxudkI3Q3NyMXJ0WFA5Y3U4dTctak9waVRvelQ3NTNid0tYMlpWbUk1N1I4WWlHVC1LZEJzamh3UXlJaFc1ZlZDTFM1QklueWZjOHA0eU55VWZj?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "千葉テレビ放送株式会社",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、未公開モデル「GPT-Ada」を一部企業に提供｜新プログラム「Voyager」、半導体設計で前世代の倍以上 - CRYPTO TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qTDRhSC15anpmTWotbU0zcDVwQ2k2YS1TMDA1OUVVTU9tN0w0aTdnWm13akljd0p3NTU4b3ZaTllRQjVmRVN3Vllpb1NTZ3BRTGRreXNRMUNOeVFHVzZQRzZPOVpHN1cx?oc=5",
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "source": "CRYPTO TIMES",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropicが「Claude Opus 5.6」「Sonnet 5.6」発表、価格据え置きでコーディング性能向上 暗号や生物学の質問は旧モデルが応答 - テクノエッジ TechnoEdge",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pNUlaaG5sTDA3dEYzaVh5ZHJ3bV93bE1LRWIyME5DaFMwUUc5R0VPem9sc18yeW84UkozNGRHR2dmam9jVFFqcUllWVE2djBYX1JUUFRLcnhGeGZCdUM2RUxwamZCd2c?oc=5",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "テクノエッジ TechnoEdge",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 ～視覚・空間認識が大きく向上 - 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PY2ZvMkxKZ1NheUF3MmxRVXVzMFRsYXRBeW8ycFR3YnktTy1hS0VOV08xQU1pbnU5SHlxMnFBRTl3RlNRaTBiTHd0MFpmV2x6d3ctZ1R3Q2w5dlFtTHpHa2kxNkFDcTdv?oc=5",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "窓の杜",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、「Claude Opus 5.6」「Sonnet 5.6」を発表 価格据え置きでコーディング性能向上、無料プランにもSonnet 5.6を提供 - Ledge.ai",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15VzBfd3Q5S3NxWU9HN1Z4Mmd4dFpCYlU1ZGZaVzhMUk5iOEpCTGFoZnE0U3hSa2Ytd3BRVk5pV1JoQlVFTUxsdTZycWpFcVdTNWpKZkdhZFlDbS0tbG5EbFpGaWQ3dEc0TVE?oc=5",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "Ledge.ai",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AnthropicがClaude Opus 5.6／Sonnet 5.6を発表——「AIが兵器開発知識を提供できる水準」に初めて到達、同時に安全対策も公開 - ai.freelance-job.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45dHJ5dGFSLW9UUk9wUzNtUEdQbF9vVU5RLUtuS2o2YnRSZnpMMk9yanFaQ0pjQmkzU3hMaG1LNnV1OUJvVlR2bENIRzhpeEo0RTBnaEZBZTBoSUh0QVBhVDBiZEljX0hPbFE5b1V3?oc=5",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "ai.freelance-job.com",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 ～視覚・空間認識が大きく向上 (窓の杜) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSEJUcFVnenRSRTRYRWFnSXlsNm5NMmtZLUNscmVVVmZ6LXpSV2FKenNBQmN3bkVHVUE0U0o0T00wajBhUkpCNzFSSTlFZEp1R3ZYTUdLOE8zUEtYa1dwUXFWa3VSWURZdDRWNDBubnVFRUNSdk9zRW9ZX3RaaGRiU1F4SUtad2RaaDNfU1N3?oc=5",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AnthropicのNasdaq 100採用・米PCE発表を控え、年末相場の「サンタラリー」試金石に - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMWmZaMlRWcDg0ZGh0U1RWSEZzSjBnUndROVpkTkNsbDhMLUtDNXhUMkUwQ3dSMWFobHdqVmYtUHBPSk12SVBlbnBGTS1LaU5oREFGWFNPVjc1YTlfRXFWUmJ3b3FJbHVnTG9ta1RDaFNfQ2RF?oc=5",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AnthropicがClaude Opus 5.6を発表、価格据え置きで新たな遮断も - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaVUxZTdYeXZvZDBlVkxHVkdaM0dNTVZfeS1CZlVpeFBjM3RTVngteVZOem9YYXVCRmF0bXYzOWQ0ZU5oeEFOdFBPdFVSZGJvVmpkaHZSdEhTRmhPMkN2Z255cko0WkZJQnBPb0V5aDloYkVheVk2MzQ4ZGRRVENLSlJDbGdGOHp4QWFxd0NhU0Z1cUt5dlFnOQ?oc=5",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "Pasquale Pillitteri",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "「Claude Opus 5.6」発表、プログラミング試験で「GPT-6.3 Astra」超え - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rZkdPWHRuU29ST29nSWdXWW5VY1FVMFdrZm0tRmo4eHhWeFA0UFJORElEVm56UmVzNV9rdkFBRi1Cd1AwWTNJRkV0dkdPNnRrOGc?oc=5",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "CNET Japan",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AnthropicがAIモデル2つを発表、安全方針への批判の中で - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FdFZRY0lXSXZMYm51QXhDOWY3ZUhBbElpWk84cGF2WGlxTnFleEdHWTZLWDRCQTRKQmtDeGhwVkZWRXNaMktYRGgzZGNfTUhEa2syeGpxb0NXcWliaE5KM0dQQ19UNWZORVhfbVdoVHU?oc=5",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 ～視覚・空間認識が大きく向上／年末年始は有料プランの利用上限が最大2倍 - 千葉テレビ放送株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51cllwNkF3SEFLT3c1dDl5dUZ4V3VpQWtwZk9FZndBREJ5U240V05UQmRxakt5RjBUYWppdEFCaG9oTDNRNDVYeC1RTDRrVld2eThmMktyMS1nb295eE9R?oc=5",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "千葉テレビ放送株式会社",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、AI研究に制限を設けたOpus 5.6とSonnet 5.6を発表 - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbnFBb2FuNm8tajRmV095dDNVbXpCdkhtVm1ISVpTWFpPUDZMMlVQLXVFSGJqREJaMURldWgzaTRick5DWnJBLWxGOXh1ZmYtLWFtMVM3amEwbTlUNlJrNmlxNnJOVUI5YU41bjdvMEFvRHNMTzY2UXp6WDM4NDNvb1pmdnJiYS1qQjdMYUJkdTU?oc=5",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "Unite.AI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、「Claude Opus 5.6」「Claude Sonnet 5.6」を発表 ～視覚・空間認識が大きく向上／年末年始は有料プランの利用上限が最大2倍 - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12SUM3V3RBTHRlUHRueWlQYnhVc3liR2FjT3JGVEtpbmlodVBZeWxNX3hBZjVRbVFIYmFJbFRXU25vNnNqMGtxMS1oUDlqczFRWWdhMGp5ZXVqanFuNzZSX1dRNm41WGFyR1VCcWt3?oc=5",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "au Webポータル",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIとAnthropic、未発表で強力な新機能を備えた最先端AIモデルへのアクセスを提携候補に提案 一部では数億ドル規模の取引を協議=Axios - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EUzVMTlkyUWF1bTRZNl9Gel8yTGF5dkV0eXRwb0hpUWNhTmlBS2ZwX2t2M0NHM0Z3Y2dpWUJNU2ptQ3M4STd6RkdYT2F4QmZ4ZkwxMERQdzJSUQ?oc=5",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "Moomoo",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropicだけ利用禁止の「MIT + NO CLAUDEライセンス」が爆誕、AI研究制限への反発でわずか2日で1万5700スターを獲得 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01WXJmd0R1TDVVS3NHS3JPaFBvM0JwNlBWU3ZTa1RTZzF2djRaT0hQRU5QNU9EV2JVd2lUeURjWDVFd2ZadUhXd2o3N09leXM1OTNsQW5TRFBoekstN3ZRRDlyTmZjWkZ0?oc=5",
+      "date": "2026-12-21",
+      "company": "Anthropic",
+      "source": "GIGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、新デバイス対応のSDK最新バージョンやAIグラス向け開発環境、2D/3Dゲーム制作ツールを発表 ほか | 週刊VRウォッチ - ThinkIT",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qNEVINmNIeDN4X2V6WFhKekxVZDdQV3BWd3FTYk9KZE84MTJjVFpaY1dlY1gyUzlEVk9IZFZaazdhTDVNMTNMM1ozTQ?oc=5",
+      "date": "2026-12-21",
+      "company": "Meta",
+      "source": "ThinkIT",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Metaの「Muse」、友達の「Muse」と会話できる新機能 日程調整もAI同士で - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MZHlCLWJnVVVSWVViX0liOVpIaGo1Q2p6enN4MURxR0JMUWZpbjBIMm5nbHpRZWN6QmNUYjB2cFc5bnZQclczUTVoVDBySHN5ZVE?oc=5",
+      "date": "2026-12-21",
+      "company": "Meta",
+      "source": "CNET Japan",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、Museの会話から関心をまとめてInstagramやFacebookと共有する「Interests」を発表 - BRIDGE（ブリッジ）",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wbm1XSHE0OVNDUGdrLXJJWmFmSV8ySHEyVlRNaTkyX05wdThpdTZKSUdyc09ENlMyMGhsY2dVd0VQQVEzak1hMFRpdVFjNG5GWWVIa1R4aUxBSG9tOURGblVvcmdfb0VRdHc?oc=5",
+      "date": "2026-12-21",
+      "company": "Meta",
+      "source": "BRIDGE（ブリッジ）",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "メタ、AI「Muse」同士の連携「Muse Network」発表 予定調整を代行、WhatsAppにも対応 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VUjRVN0Zkdi1veHZrX0JBcnhza2loc3hxR3lXNVVJS2ctM1M5RDd0ODZ2LUsyMExsOUVjcG9HQjJEMzk5SThoM0gzSG9TLU5idTVn?oc=5",
+      "date": "2026-12-21",
+      "company": "Meta",
+      "source": "ビジネス+IT",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、ローカル環境で動作するエージェントモデル「Muse Glimmer 1.5」を発表 - 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpeEFzbVZMZ0VXT0lXT1pLRjVaeklIYkFxdzlwTlMxdGYyUVBmel92cHdjb3NjTGk1MmZaRmEyZUlMVDlxOUk3ajExcGpaMHhWNWVUb09QUmo5ZE1wUVZNX2traw?oc=5",
+      "date": "2026-12-21",
+      "company": "Meta",
+      "source": "株式会社インプレス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、AIエージェント間の計画調整を可能にするMuse Networkを発表 - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzF6WllRdUYyY1l3ckExOERZeDljTGZDQzRJVjRLMUotanNzY0RfVDhKR2pwNkYwSFBlNWRYTTBSeFdiSlBLOE13Rm5naGF1VEVMUGs1OFg1ekkyUmFKX2l3UGhOTDl2QURqMVVlUHhMb0hpTlprMFFneUkyMG5sR18wNmJZeHotMlFYZmswV1JVOVE?oc=5",
+      "date": "2026-12-21",
+      "company": "Meta",
+      "source": "Unite.AI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Metaの「Muse」、友達の「Muse」と会話できる新機能 日程調整もAI同士で - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tbk9XbEtjTXNlSmQwaXNVb3JmNWtYVDZOLWVCNjJBOGJpS0JrSml0VHFiTW9mdWNrUzhhUkRiWjJxUV84eWJNTDVGWGtpUm0xQ1pVRFZEbWxuRG5oMXFsMjd3c1NXc0hfUk1DUHd3?oc=5",
+      "date": "2026-12-21",
+      "company": "Meta",
+      "source": "au Webポータル",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta「Muse」、相手のMuseと予定を調整する「Muse Network」を発表 Glimmer 1.5、六本木のイベントも - innovaTopia",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43dkRVWkhkdkE3OG1ZZS1TSjRfLXhpU1RBVjJoamFqa3pQcHJyVUxaSGhsV1AyRDllSXkxTE44NW5XYmZFUDQtM2ZwM0t1bXM4U0Jn?oc=5",
+      "date": "2026-12-21",
+      "company": "Meta",
+      "source": "innovaTopia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、サイバー防御専用 AI「Gemini Titanium」発表 ～ 重要インフラや政府機関に限定提供 - ScanNetSecurity",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12Tm1lTDJOcTMzT3RNSk9tdDVhRXU2TlJfR0J3c2M0SVIzNkhwNUlRWnRURllEQm1hVkxxdDlBWDZxRlY1M1VucVJXNXhyazg2aGpDLXp0b005NWI1UGZ4Y0JrTHdJMmVK?oc=5",
+      "date": "2026-12-20",
+      "company": "Google",
+      "source": "ScanNetSecurity",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "PCEとGDPが水曜に同日発表、Anthropicのナスダック100採用で約187億ドルのパッシブ買い - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwWVBOOEpsNVU4T0dVWlY4aV9IT3NEYkM0alZBdG5lRzh1aVo4TTlnTkU5TzhSd3lsdFo2QzFGZUphU0thbl9idTV0VFZSOXpmWFczSnV5NGVsUzg4bGlGcUR1ZDN6NzE4aVNoclVpZkhoREZV?oc=5",
+      "date": "2026-12-20",
+      "company": "Anthropic",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、2月9日にニューヨークでAgents Forumを開催すると発表 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYXA1TmQ5cmxIdEFzOXQ0azcwdkxNX3RqTndYZmhRVS1ha1h0TXlyY3otelR1ZjdpWU92X0JUR0pfbDR6aTVKTTNLUC1BNm85bGRJaEpuYzA4S1FuMlljV2RRZzJ1SXYtQ0hrSFJMdlpSRFBGcWJNc1FEeTBVTFNDcDBzdG0?oc=5",
+      "date": "2026-12-20",
+      "company": "Anthropic",
+      "source": "Pasquale Pillitteri",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xeFVnMENncUY5azRkV3dPY3lSU2cyemMyUFpVc196b0dxSThhSzVHOXlwa3FsQl9ZX2ZUUjFSejRZZVEtTGFIaXRNR29SR0ItRmlKZWsydE4zaUpSb1RtQmxRY29VQnRvQUE?oc=5",
+      "date": "2026-12-20",
+      "company": "Meta",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "SpaceXが初の決算発表へ、48時間後には9億1,150万株のロックアップが解除 - FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GWWhNYnVLLU11blB6Y3BrbElyVFJuUy04UWp1dG9Jb05oel9NRVBtenRqYTkwcExoM0tmcWRjV2Q4bkQwWENBTjYtQTMySW5IZnV0TmpBMDZMVkg3RV91OERhNk9VYmJURHhITjhuSm5tUQ?oc=5",
+      "date": "2026-12-20",
+      "company": "SpaceX",
+      "source": "FinanceFeeds",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "SpaceX上場後初決算、売上高倍増もAI投資6倍に膨張 時間外株価6%超下落 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82NnVMMzAzSWp5Vmo2RHNpcFlzd0xzMDBHRFN5dkljQ1dRVEJpMlIxbjNOZndpU0FrUkllQm9vWVZRZ2kxUzBlX1NTWTZBaVpnU3ZRQ192Z3hUUlFsUmw1ekFwdENZSXhSTFAwUGZ3Q1UyeXgy?oc=5",
+      "date": "2026-12-20",
+      "company": "SpaceX",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、LINE公式アカウントで対話できる広告を提供 - Dellows News",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE93NmdwQVhBR2R0LXFkeFk0UHdLNGJUMVA0czhfazFaQ0cwS0V6QXBOaThMTjhHOGp5dl9BbDY5ZEFvR2RVSWhJ?oc=5",
+      "date": "2026-12-20",
+      "company": "LINEヤフー",
+      "source": "Dellows News",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、新音声AI「Gemini Live Duplex 1」発表 人間のように「話しながら聞く」が可能に - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcmFlV2JlSEduNVBjY21jQ0tqZ3NKbWNjT0M1MnFDcUh4UVRCMjNpcU40X3poR0hxamhDSEFlTmJGLVd6NUZGdjgwOU1Ic3RhWHNIOUFncXBZbVhMR3NOVWVOdDEwYk5WajRYNUhUYzhMRllxcjR6Smw4bGNtWGIzLVdaNk5McGUyNXBMYWlB?oc=5",
+      "date": "2026-12-19",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、新AIモデル「Gemini Helium」を発表 処理を高速化、無料版にも導入 - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hU2ZmNVUtN0oyZzlJR1FfX3lTVkFZenBFYk9JMFJkeDZjVDdXRUN3M3FyMWpMZ1NnbEZvNEZ1dHQ4OWg0d0s1b0ZkdmxKbHd6ZHc?oc=5",
+      "date": "2026-12-19",
+      "company": "Google",
+      "source": "CNET Japan",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、新音声AI「Gemini Live Duplex 1」発表 人間のように「話しながら聞く」が可能に - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKZEhYYVJjajZWMFVTV3lwYXdKQkwyWlM0LU9na05pNnRMQ09vMkY3bFJYdGsyQWt4WklJZHp2ZHVROExnRmVlcDZ1NC1UckRlSGc?oc=5",
+      "date": "2026-12-19",
+      "company": "Google",
+      "source": "CNET Japan",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8teWc2MWhBeHRlcmRmRnM3WFFLUnZEQVhuSEkxQ0tNVkRGNEl4MDhrU1hxRVY4bFZ5bnFhbzVudEp2Zkh5THhFTjM2RGJUcjJmc2JjU1gySUNZQlYycTItVXlnVEdHakhMckE?oc=5",
+      "date": "2026-12-19",
+      "company": "OpenAI",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用 (ITmedia NEWS) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNVdxR25jSEJmRHA1aVpNMU1sMHRHTjB1ZElJS2NpRGY4cE9jZjVVT3BYZWNrUGFpZlhTUHBWY1g3VjdRbVFkd2xlWVNUck1ab1pCVV81WGcxZks3eVhnNzlWODBjRlpFSGM2eHZUSmNHZ3ZQZjRXZHpFempQR0dvaU5BWXM0N1FqQmk2cVBn?oc=5",
+      "date": "2026-12-19",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DbXBRV2U4akNxT1JiRHp4VkgxSGVFRWxSSEJ3SFktYThwSEc2Nk9kNGVhVVpXOU02bkpBY1JsQlo4ZUFVWTBPVGMxUi1nRXNqdUNScTcxYS0tMEZ4RnkxWllvbGtxT20taXc?oc=5",
+      "date": "2026-12-19",
+      "company": "Anthropic",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、Claude Haiku 5.5を発表——大量処理向けAIのコストを75%削減 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nNXo3UGVubUtOeVRYdGxJVmlmM1JwM0FfNy1aWWRNVjhhSV9oaGhyOC00SnViaDFwb3RqTlk1SWJDNmtjeVB1ZUc2UjEzOTJxbmJrSTZnSGlheVlvWFZfcjN2TXdZcVVBc2g1dG5TUVk2SzNE?oc=5",
+      "date": "2026-12-19",
+      "company": "Anthropic",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AstraやFableの新版、発表直後は凄いけど時間が経つと… 的な疑いも解消？ Anthropicが「本当にそのモデルか」を検証する技術 - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGQTFnZWlUbGlDOWNWYW5Dbl82T2x2Tm14UDFtNkkxOHBZNEJTMno4QzZ4Y3JMal8tZ0E1ZTNRWkpJOXIxV1ZZV1ljN0JmRUlBS0E?oc=5",
+      "date": "2026-12-19",
+      "company": "Anthropic",
+      "source": "CNET Japan",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxaFJOVURCeC1rYkRNVEdsemE2enhtNWtod0JtbmdDdWJQcVdzUzdrR3pNRHFxc3FURzVIT1NkYWd6S296d015QVI4azBCQ3o4LXdveXBoR254RmRPam9ENnZfRHBGbTlTVXc?oc=5",
+      "date": "2026-12-18",
+      "company": "Google",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供 (ITmedia NEWS) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGtzVDFVNUpqc3d1djd3MjctQzZjQ2NzTlJtUFVobm94LVQyYmpfaHA4bjl0TVJ6UkhJTVhXckdqRjU3Nk5IcEtLdE5GZWNVLXZJY3NYRGhrbTRmMjdLcFFkUy1BbEhBQzZJTlFmYTZrc1ZYbFJTRHBaM0lMOXRvMlFXYlpVSlBDU3piVTl3?oc=5",
+      "date": "2026-12-18",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "グーグル、Gemini Heliumを発表 コーディングコストを最大30%削減 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5haHQtZERIOVdxeXRvOHJ2QnpYRm0tMy13YnI5S0NyMk1vdmNhWUhILVVhWWxoU3ppbjNaYjRJNnd4SEhJM01HMVY1VWVqM0IxTU9JanE2UE5hdUV4TW9QVW5nZllRdFpVSVpURUpBSTBrZkxN?oc=5",
+      "date": "2026-12-18",
+      "company": "Google",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "全二重ビデオに対応した GPT-Live-1.2 のご紹介 - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oUTB1M2NNNW9rRkEzSk56Q1NLVS1sRWhfQnNGYTAyWHBzTFQzV1JVczBoUTUwbmJ2NlA5M1NYOWk2ZU14RGl4Y1ZnTGhzTEhOcnU5MndiU0tCVjVNcFJpQUFtaU5jZTg?oc=5",
+      "date": "2026-12-18",
+      "company": "OpenAI",
+      "source": "OpenAI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、音声モデル「GPT-Live-1.2」を発表 ChatGPTでライブ映像と画面共有に対応（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93NTN1bnBvUlBsTk5TVkNwR3FDWDY1QkFNMnBBSWg0V2ViZTY3bFNGQlNyQmxkQTRDa01KZnZuTnRCRnJMSkV4N1ZEUXl3WXlkN3BUdEd3VUI4bGRhNjE4WE1kdEE1aVFERE5BRkR3dUo0UGx4blhfR291MGU2eFk?oc=5",
+      "date": "2026-12-18",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、音声モデル「GPT-Live-1.2」を発表 ChatGPTでライブ映像と画面共有に対応 (ビジネス＋IT) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVnBCRGNsMk9USU1xSk9jOVV0bm9LVUR4VktoTUltc3V0eUEya0hza1lIU0JGSlNxYVZDSFJ4aG9wcS1mRFdCWTA1SWtpWHd2TXI0aDgxN3VwMmNWUkdkankyajZMcnBUWUI0dnpSMWZCQTZjaGhHTFNBaTlQV1RIMTR0S1JfcXdQckdsaWZ3?oc=5",
+      "date": "2026-12-18",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、広告事業を加速：広告主向けAIツールを発表、「スポンサード・エージェント」機能のテスト開始 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tOUFPdmQwUnRJOE9JTkI3OVdjN3VwMUo4a0xKUnNGOWV5RVNMbDZSVjR1WDVPbkJZZm4wc0RHZmdCYjA2c0Y0ZHJvOUlyNWZDbzlkQl9uWThZaHBlV2s3SVQzTklrQVRlYWh4RlAyeC15LVJh?oc=5",
+      "date": "2026-12-18",
+      "company": "OpenAI",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、Claude Opus 5.5を発表——フラッグシップモデル価格を40%引き下げ - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2Mi1ObXYwOGxvbmdIeTVNeEVYN2RkMkxQT3R1WlJWbEFnZUdiaHgyZGVOdThwbjRBZFdtNGxkdDNjNE1NU2E4SU9Ib0k0ekhrN1JvTmd2Ynhic0g1cVZJelpqMFk5b3NNN3JPUTdPTmNJVlVw?oc=5",
+      "date": "2026-12-18",
+      "company": "Anthropic",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、Museのボイスモードを日本で提供開始 - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWGZtSFdlR2NpN1dlazl3X0VDQlYwVmtXTy1zSXZVbEc5NWlTVWM4b0xlSE91OEE3dTkxMHNmNGNKUmpGUFpjQnFMc3lBUGtCblhjUXJKVG1VaXk4OGpUZHBUOVRUY3JsdmdEbUJUdnlUeG9pWm43ZnQ0M1FCMVROeVV5QklpSWRUYnfSAY8BQVVfeXFMTU42SnNYNWhJQ1doVE5qei1mWWVyWVN6SHo3dWRlNkhnVUxfeGFwbDNXRl9rVXl0ZVhzRThDNTdQaWI1cUZyU1pxR291cVhnN1NkYzEzRk1BNU54WXJuVFVucDBDQ2hGaUxPQlNkOTFHYlYwSG52cVI5YlRnT2VNU094UlRMNlF5NnNWYTRUalE?oc=5",
+      "date": "2026-12-18",
+      "company": "Meta",
+      "source": "Facebook",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、2027年上半期に企業向け「Muse」を発表へ、巨額のAI投資に対する回収を目指す - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPc1E3YnpDVmRTNHhWQ2VJUGFfczAtejJ0ei1LWVZwLU96VjBZbG1VdnA4UERlUFBjVE1RT01xNGVFdTVncUJDY2EtMGpyX3NjaG5QWUNsUVNuWXRCZ2djNm5adG1FdWdrY3VwSHNKU2NGWWthc0NpRlhXaERGZk9RY25IUnR4NTBnbGc2ZGZmSllyOWhKR0JCdVE1UUZqSDJZVXFtZVFR?oc=5",
+      "date": "2026-12-18",
+      "company": "Meta",
+      "source": "Moomoo",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Xが引っ張り更新を元に戻せる新機能をテスト中、情報源は複数のリーカー投稿のみ - shiritomo",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1EVnkwUW80SzVXVEtZeU1ydTRqVS0tbS1WY19femc4US1ZRDlQd2dKWG1YWTFrY1Z2NmRsQWs4LVA1TDQ?oc=5",
+      "date": "2026-12-18",
+      "company": "X (Twitter)",
+      "source": "shiritomo",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、検索広告で計測タグと新コンバージョンAPIを提供開始 - RTB SQUARE",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VUElxdGhnOW8tcmdwLWJqdVNMU1BJaTBWc0RFbnlfVjNtaC1tdDN1dFJEYjJudjNEMzlkZUt2aURnYV8weE5uMk9ad1BrUQ?oc=5",
+      "date": "2026-12-18",
+      "company": "LINEヤフー",
+      "source": "RTB SQUARE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "日経BP 広告冊子の取引先1社に対して約1500万円を過大請求 役員報酬を返上も - ABEMA",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKNXF6ejFqNXQ2NUVveDQtWVQxVlUyLWtmdkJUZFctREVmU2tnX1pBYXFMUEpfMkNlQTVYWnlUazVQQ1czMzNwTk1NQWlLQzRsbml1VmNQR2FCZw?oc=5",
+      "date": "2026-12-18",
+      "company": "ABEMA",
+      "source": "ABEMA",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VOUtDWjQ0VG5XMFpSVFROVnhLYUcxOEI0d1kybzlZSjgwN2l2RnliZlRMYzdvV3YzUW11a2M4enozRlEyZXhnSVV6STV4MDdtRFBycVQwa0JFa1RsX0lkcW5LV25wUnJZRXc?oc=5",
+      "date": "2026-12-17",
+      "company": "Google",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google CloudとSalesforce、「Geminiforce」を発表 営業担当者がアプリを切り替えずに商談準備から提案、フォローアップまで完結 - Salesforce",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RWkNVUnpsYUxLTXl2bEVqaG15S29ubTBKSXM0NFVjS2gycGQzWWlOVUQ0OEh1dHNpa2xvOERoLWE5RVVGemRmX2pXZ0EzeWF2azFmU2JxYkdkSXYwTzE5bWh1WmpmX2E5blBvb1pJSW9ZZ21SdWhZ?oc=5",
+      "date": "2026-12-17",
+      "company": "Google",
+      "source": "Salesforce",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル (ITmedia NEWS) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcmJxcEpYOHdnT09nNWNBX0kxY2JEQlhIZzF3RjRCd1M4cnhCSWpDRmt0MzFURVd1YnlmWnNMa1hla0t4OWZ0bmtXN1RzZ3pHZ0kxNVpja3E2VjNLQU9tYWtpVHRyY3BoWDkweW0xVlMzdV9uTGRVYnNxZTNDYno1anYwWndWd2dYa0l3OXVR?oc=5",
+      "date": "2026-12-17",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、デスクトップ音声入力「Quick Write」を発表 Claude音声対話は50言語に拡大 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KMTAtTzc5Q2p2UW91R0xtVmlMeEU1RTZLWXhUaURnUXVWSGpfQVhuSEJWcVFueWlqdzZ1QVV0QkVsZWowS09MUDZPN2FtNjJDdWk3Qnp5b0NKZTlDOFp3T1BxLWRYa3IyVmx3Wlg4dVhnT2dQ?oc=5",
+      "date": "2026-12-17",
+      "company": "Anthropic",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic「Claude Fable 5.2」発表 わずか8日間でOSの試作に成功 - ASCII.jp",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PM242RUhiU0tsY202Yjh4bnF1dW9vNHJOdzB1WmlGYjJPTlJ6emFCSVkteFRfeXdlWXNHV0cycXU4S180SmpWM2pqbUFfdFRHcmtER3I5cXJGaFVWbTVMRUxLcHpMaldWcUlvemlMVlA?oc=5",
+      "date": "2026-12-17",
+      "company": "Anthropic",
+      "source": "ASCII.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AnthropicのDario Amodeiによる重大発表（独占）｜Cleo Abram: HUGE Conversations - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfTzQ5SklRZTlwZk1Lb09nRnlZU2JrQkNDNTgyMFM2bVhUbkw4ZVU5VDZyZmpUeXlIZ1luNmp2RTRFcUtXTEE4c2JteHJUakJGS2o2VTFIRDF5OU02eUE?oc=5",
+      "date": "2026-12-17",
+      "company": "Anthropic",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、Claudeアカウントで外部サービスにログイン可能な新機能をベータ提供 - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnVFNXNzTHNTOF8wNDctQ2hWclRhLUVvWWNRUklUMHhCMFNuc3ZPbG52dE9idTNuN19xRWRUOVpfTlduQVQzWDZvVU1yYUpLMUg2OF9IZHhReUZicjNiLXFKam1nckdiX3RtSmtnV2ZUN2NCYnFJTm1wVC1MZENmdExlU3R2dWM4WlhxU3BjZEtzM3hEdFAycEY5ZXk5cjA0RVBsR1dBc2YxYlpMZ1hQVVBDOUVBSHFYY19jRUhn?oc=5",
+      "date": "2026-12-17",
+      "company": "Anthropic",
+      "source": "디지털투데이",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Metaの最新動画生成AI「Muse Video 2」を発表翌日に導入。genas.ai「Meta Studio」で音声つき動画1秒24.2円・画像1枚4.4円から（税込）｜SNS広告の制作費を削減 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTakhGcGk2VXcyOXFqS3pYQXc3OUJVWlJfeHhNRjhRU1dLOGZPTTItRWRQUFJzY0pDemQzUlcyZF9rQ3VTWkU5Vl95VEM3eFE5RUtISHU1RWdra01VUV8tNlZpRkxCUXZ4cGdJ?oc=5",
+      "date": "2026-12-17",
+      "company": "Meta",
+      "source": "PR TIMES",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、音声付き動画を作る「Muse Video 2」発表、秘書AI「Muse」にも組み込み（窓の杜） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43Z1kwaERIYjBjTFg1ZFVXTmR2SVloUmNYQU43RlZHTkpiSHJqeDltR09qTkNHdkFNMGQyREJudzZObl9QWlVfRHREWTdybVlVRmhOaFBiOHhuUW8tS3JqbzdHbkNLbXFvQV9ra1BPbVRITFZPWVNGaEVFSHAyMjQ?oc=5",
+      "date": "2026-12-17",
+      "company": "Meta",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、音声付き動画を最大30秒生成する「Muse Video 2」発表、複数の場面をつないだ長編にも対応 画像の「Muse Image 2」とともにInstagramやAPIで提供 - テクノエッジ TechnoEdge",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yLWRMaFdiNl82cTdOZ1c5UTVXYTFMZ25qVjNaYXBEU244cmJSZTB4LUtrTmpKZjFsSU1Fb3B4MVZKOTZ6UUFxQTE1N3pGclpuUkdoUTNYc1ZQQ1lPYm5jNm9VUnA1YjQ?oc=5",
+      "date": "2026-12-17",
+      "company": "Meta",
+      "source": "テクノエッジ TechnoEdge",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、音声付き動画を作る「Muse Video 2」発表、秘書AI「Muse」にも組み込み (窓の杜) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdjB2SWowVFJCaTVXb2g1dW1LZUFWOS1BVV9XVkVfWXpfVkVIV2ozcWdiajR4R0xld2tjcTBIYkxIb3d2dzhJT3YySXpERmJzZEFoRXAtM0htanlTMU9DMkdVYzlpVWx0N2wwZ21zSGhubFpIRVc1NVNMQWh1MlJjUEpiaUhfT3RUclptUENB?oc=5",
+      "date": "2026-12-17",
+      "company": "Meta",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82YXloMUpoQm9sdlpEeTZwVk9MU0IzLVdjd3p2dHFMRXR5UTRsR21aaEpYRXBzdGZadGtHRjhfWXE5VXp0SFVQYjdyV2JUdWtaODRoRGpYTmp2cjFFdnAwTm9RUDcySzVoV2c?oc=5",
+      "date": "2026-12-17",
+      "company": "Meta",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "メタ、動画生成「Muse Video 2」を発表 最長30秒で音声と同期、広告ツールにも搭載（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkcWtfdkRSQWZxZDBPYTI1enpqUl93YjhTSjAzZWlXekd2cTh0NFpRZTM2MUhTbHp0TmVXNURXSVMtSGkzR3d5YXF0allhMEZYY2s2TWZ3ZXdvaHdFa0ZPNVZOVkpXdHNjaHdJbHVrSThwUThsVnU4NUdJUXdCNWM?oc=5",
+      "date": "2026-12-17",
+      "company": "Meta",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、友だち追加なしでも企業に相談できる「チャット誘導広告」を提供開始 - 株式会社ヴァリューズ",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kb3dORXJ6VWVaZWI4VnFlbU02cFlpY2NRb1B5a3M3eld4bjNyd0VTbDk0eDdMSUJlb2RMZnA1NDVNR1AtUEUwLW1fRk0zWkxQVE9vRFJydw?oc=5",
+      "date": "2026-12-17",
+      "company": "LINEヤフー",
+      "source": "株式会社ヴァリューズ",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "「ABEMA」、国内パブリッシャー初となるIASとの直接連携によるCTV広告のビューアビリティ計測に対応 - ABEMA TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43Uml6dGtJMi1BNXV3TUxtX0h2ZnlMYWZ4QXZIOFFTdGh4VXZNR3l5MGNTRmlja0R3UEJlMGg3dk4zckJFeUhQaDdYX1dOQXUxQnNhQXhYMzVjS2h5OUQ0?oc=5",
+      "date": "2026-12-17",
+      "company": "ABEMA",
+      "source": "ABEMA TIMES",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpb2FsYlN1UXdxWjZzaWRreU8zNHZDMnBpSWVNTkhIWGJLUDg4cG04NENWWEotLWpvYk1FQW5fQnJWVHIzYU5YeTdxZDZSbFRMSkxNYWhOZWtiUFZnTTUxMXZsejQ0V2g3WEE?oc=5",
+      "date": "2026-12-16",
+      "company": "Google",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hYkRXVXBmUlFFb0gtb3c0N0oycGlLQl93S09mcnpBZUpNRjhhUU1wdW1OaUdZcjFOVXMyR1VROEd2aGFpeXMzd1o5czVZUGRkc0x0UHZsRlVtd3NNQ1NoWVBvT0ZvV1ROUlpYaQ?oc=5",
+      "date": "2026-12-16",
+      "company": "Google",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Smartsheet が Google Cloud の Gemini エージェント向けプラグインを発表 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xekFydzg0cU04TzRWSjJHeGVpUUFFbms0Xzd5SlVGM3FmQTNuN0FPc0tHYVhVZ1BpQ3hnSGhFdEtfU2c4ZVRhWUxhVFpmUW1IeFRUaG1sMUNLNGNINm5ibXhxSGRtSW0weU1r?oc=5",
+      "date": "2026-12-16",
+      "company": "Google",
+      "source": "PR TIMES",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Googleが判断特化モデル「Gemini Decision 2」を発表 ～価格据え置きで精度・速度向上 - 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pN1VhZGxZekxWY3ktUHplY1JQb0g1dmE3RWY3VzBXX01QM0xJb0dhcXc4Rzl5c0pNdE45ZTRhRkRGU2E0T2o0RTZZNEpVd1JPQmttdDBab3JhQXp2RXZtTXNUbG5XeUVY?oc=5",
+      "date": "2026-12-16",
+      "company": "Google",
+      "source": "窓の杜",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、サイバー防御AI「Gemini Titanium」発表 Chromeの脆弱性まで発見 - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uSG1KQ0JsSmo4WEI3VVA2UzlhZXlqZGxqM2hDMWFKYks2bGRPR2FvT2lOeW5hWlBoNEN2X0M0ODM5RjBhTWQwWFFLTEF3YWVrT3c?oc=5",
+      "date": "2026-12-16",
+      "company": "Google",
+      "source": "CNET Japan",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見 (ITmedia NEWS) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYm9OM0hCWkd3bXMtQjM3UEtOeFdKb01SU1k4N1dDRFVJS2ZyelQzWERRNW5iRFREa1R5dW4yNkNxbmpYbk1uSFhjMUdYMmdVcDlJWmZhOVRQUzhjMVpxVnBFVy1SMmxnSFN5d0xPLUZ6YVhLVFYwT0Q3am5VTFFBRGpRcE4wUmZCMFJlV05n?oc=5",
+      "date": "2026-12-16",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、音楽生成AIモデル「Lyria 4」を発表 ～言葉で編曲できる“音楽生成の「Nano Banana」”（窓の杜） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wd1JrU2otSnI3Z3VDR0ZSOWZHcF9ZSFlmTV8wV3ZFX0RaZDh5S0lLMno4VXVhb2dDMGJmdlpfRV85dGtDNDNFM1dIeElGZFliRUItSU1WVGtyWE53bk9EUEN1TWIwNU1qQTZYcXIwQWZ6akU3WjJyandZVTcwdzg?oc=5",
+      "date": "2026-12-16",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、サイバー防御AI「Gemini Titanium」発表 Chromeの脆弱性まで発見 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41TDBkRDVJUTRxZF92OFR2N2NZOTNmTk1DSUVxbTFadlJRRmI2MzhVUUt4TExfS2NhWEdIOXpMclRnYmJfOFJBMGRIX01FdDhyczFid3pYVFJ5cE9rMk1kV09YTmJ3LTY4TEJuNU5QdzZUejNEVWFSdG5Ua3pKZ1U?oc=5",
+      "date": "2026-12-16",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Googleが判断特化モデル「Gemini Decision 2」を発表 ～価格据え置きで精度・速度向上 (窓の杜) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ2lKZTdYNzdZNnlTWDBxdzB3TWZ4VmdFOVpGLXhWVV9VcFJ6bUEzRDVOZkVqbWRQRFN6OVY3UkVialpGbzRmaHEydzBxOF9DQTVQMG5LQTJvTWdWR0pMQjFCNnVkTTVoamg2aDQ4UW41RjBheEJyaklFWFhMWTRsUjNXbjNjMXlseXVNb09R?oc=5",
+      "date": "2026-12-16",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、サイバー防御AI「Gemini Titanium」発表 Chromeの脆弱性まで発見 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTjVMN3hiWEZwemx2eUNJMWNKS2JkN0trVndlNFQwekFmc05kUmRzaDNGWmZNS21tZ3BXWTdDWURGcXYydUpkMExEOFhZN2N1QlNmbEprU1FoOWh3dkpBS2xfR0RKaS1NY0UyVVd1ZDRQWFRWaXFKYWNSYUYySzJRMVhVQlJjNzFuamxnemF3?oc=5",
+      "date": "2026-12-16",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、新AIエージェント「Skydive」を発表--実用化には課題も - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CRU5MQjdNajktX2J2R2pqUUFCNDV5ODdGczVldDY2aHlNRnJ4YUJBMG5VQl9xUHBoSlZXTm5SWURVWlRXd0lMSGtUQjJUcHYwLTNr?oc=5",
+      "date": "2026-12-16",
+      "company": "OpenAI",
+      "source": "ZDNET Japan",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、新AIエージェント「Skydive」を発表--実用化には課題も - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KZkF1MDVwRGs5ZkI1QzByb2VMc2VnUHNQRkNjLUdBR2VOeDBBTm9jTkIyczQ0VUxLX2c1NE9NbUJJVjFrVEU4bkx4TmpSREFGLUFsWTdvUnE0YWJmeF9BNXgtNFZHXzNRd243TVBweEVJZzJOeFpfSE9jZVFpUEE?oc=5",
+      "date": "2026-12-16",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、社員5,300人に対しClaudeエージェント43,000体が稼働と発表 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMXJXNmp6NWJ3WXBhVGpmVGR4UVpsLUJmZWIwZWRKQWNmYi0xY1J4dzFtT0p5MFZpUnAxcENxRHB2ME5EQ2dWaGxjRnZmUy1OLXFzOXVfYVIxb3ZSSjhfUjZVQ0pCcmhyeDdzLWRqOS1qenlZOUFoUmc4VFZBY0tqMm1DMTF2R3E0bEZv?oc=5",
+      "date": "2026-12-16",
+      "company": "Anthropic",
+      "source": "Pasquale Pillitteri",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフーが「ビジネスマネージャー商品管理」を活用した動的ディスプレイ広告配信に対応（Web担当者Forum） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BNHZkcHRGejVwYXIyX0tITTlmdnFxRHc3REIyRmNXc2ZBTFBoZDIzQWxteTZHQUhBeW4yZ2oyYVlUaXl4S0lRNDFrVTBPYm8xOWZSYzBYekMtQVRTU1BQRXJDWFJ1c2V3MUlBRDZmdmFGUVhBNGVGVmNfM1VGTjQ?oc=5",
+      "date": "2026-12-16",
+      "company": "LINEヤフー",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、広告からLINEで相談できる「チャット誘導広告」提供開始 - ECのミカタ",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfZnJFeVFSM2xYeUk3RjRJXzVBVTNZWDZRcWNGYVpXUWdOVjJ6elBEdXFtZlJwNkhXQmplVlVSdE4za1NxbE9MdGsyZzdlNGx5ZDZjaVlKdU9yUzJBSnRzdWM1c2M?oc=5",
+      "date": "2026-12-16",
+      "company": "LINEヤフー",
+      "source": "ECのミカタ",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Amazon Prime Videoの広告を追加課金なしでカットする方法 - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU3cwRTJNVlF0MHdJeHh3VmREUXFvU2IyYjNBVzhoeXB3eVNFZWhjVUNDWVJYQ1BlM3JGNERnSWpHSXFNYkZtc0JONmI4d2ctUll5b09EVVBVMzFxbGdfalJycXdQMHBDbmhJR2Q0d3IxWm5ac29JSlFXekVpdDRmVGpva3pPMGRkbEE?oc=5",
+      "date": "2026-12-16",
+      "company": "Prime Video",
+      "source": "Gizmodo",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、「Gemini エージェント」を発表、「Muse」「dots」に対抗 ～米国など無償提供開始（窓の杜） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUVldfNkRuYXFwTEwxU1BNODQ3T3ktWmEtS3daTnFuV2lRNGNMbGFYZjM5S1p5OXdlcWs1R0l4QzQ4SHBLTU5RdnYycGFaZy1vMHg1UWRtNEszN25zOE1fLU5fR2prZUVBVEs4RktmS3pLRTBQODNaMTdBVVdsQUk?oc=5",
+      "date": "2026-12-15",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ic3YwYmxob2QtWkZMemc4bXFxTXVha2EzaTZFak1FYTNMYm5IaWlodlREVnItS3pSUkxYbEFZYnAxQ2RiZGQ5dUFoekhUOXYxR3YtNjI4cTV0bno5Yi01Y2VqUDdCMmVsc1E?oc=5",
+      "date": "2026-12-15",
+      "company": "Google",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、「Gemini エージェント」を発表、「Muse」「dots」に対抗 ～米国など無償提供開始 - 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14emlyY3F4OUFYSW5YWjk5TV9ZYThicmhPTlhZb1kxd0ZxZjhwNmxReXVZWENWUzJCcjRYekVKREdBVFZ1b1FXbXZPN3hKMHg0ZVd4aXNpa3ZGaFpqdUVXeVNKWDNqNXp6?oc=5",
+      "date": "2026-12-15",
+      "company": "Google",
+      "source": "窓の杜",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "グーグル、先回りしてタスクをこなす「Gemini agent」発表 無料プランでも - ケータイ Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xb2V5QVpHcXdkTmRmNzdnNWVoTjY1OEotMHdhTWpSVHVXVzRLU1lYaWZBMTRDZ2JMVHV2SWVzMlQyQTJYbW1RcDFUMG9rMXN3WC1IN05SOTdlX0VhMENzd0l2eUNzZWM?oc=5",
+      "date": "2026-12-15",
+      "company": "Google",
+      "source": "ケータイ Watch",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、最新画像モデル「Nano Banana 3」発表。緻密な編集や透過背景の生成などに対応 - AIsmiley",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrcDNKWnNxbmk4SnhiWHhlSGV3bld5WWpLUXduZkhnSUJCYnotX08weDFFcDEyLUNTMTQ4ZlpINHJuSWpGanFyR3RRWjB1eVNDRnRpU1g4S0N4WnZQeVl4WHF3?oc=5",
+      "date": "2026-12-15",
+      "company": "Google",
+      "source": "AIsmiley",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に (ITmedia NEWS) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS1Z6Q1BMTi1YUWgyekU4aFlhanVzNEVFdF95cGRlV0VWcTR0Ym1oZmhBRklVQmFHa2l5YnEwU3J1ejBlMW9LMlpOZ0cyRERRTTBjdkpHLTVLc3FYWVFSekZSY3lBT2RmM3pveHFRMTY5MldiRVBXTXVmN194MXpCeG42UXhTdHI5UnU1SktB?oc=5",
+      "date": "2026-12-15",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "グーグルが音楽生成AI「Lyria 4」発表、最長5分の曲を作成し、楽器や部分ごとに直せる（ビジネス＋IT） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQcWFEUDg5Y0g3bm8yZWotYlV5clNvLVE3VEZOQ0cwNWZhZ3dLS1doaFJXLUR3d3VGVjVvQWh1bl9tLWFhQTlrekhlalV3RkluamFfOGE0bDJsVEJIZzI3NkFzTFg3MlFjV1A1cUxqdVMxUlpWMmRTem1rVWtYbUU?oc=5",
+      "date": "2026-12-15",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Gemini Live: これまでで最大のアップデート - blog.google",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11SnhhM09SV1laZEZMaUhRX0ladzFzVWdGeWZfOWNuX3NkUTNjTmFBSzJ0WTA0NlBlUVdKRTRFNjQwRFpNSWNES2dXcUs3SXlYZW1lNWFhcTN4cy1fMFpZV21uclQyc2EzU0ZUY3d6UlRNNmFGcjNSTnRuc3c?oc=5",
+      "date": "2026-12-15",
+      "company": "Google",
+      "source": "blog.google",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表 従来のAI操作より最大26倍高速に - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9COE8wd2gzOGYtMDY1dzUtVjRHZ3Y5RUpFRHFtNUdISUVIOW5aWU9SRWJrbFlRa3V1UmNEY1NCaE43NXo2RUxMYUp1ZDRjSzI0dEpTYnc2Si16WUxnMUtiaHJ4enJGQzY5U0E?oc=5",
+      "date": "2026-12-15",
+      "company": "OpenAI",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、言葉でPCを操る「Skydive」を発表 ～従来のコンピューター操作より10倍以上高速【12月22日追記】 - 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mdC1Qc0RJTHV1Q21TYmVCc2NvWkZXZWNGR3YzT1lIM3gtX05CX21lRWlCOFc4eE9abWJRN1M1elM1VlE0QTZ5RFQ2M05DN3BXRXRfMi10M21VNlRidjFxTXhNV216cDdj?oc=5",
+      "date": "2026-12-15",
+      "company": "OpenAI",
+      "source": "窓の杜",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI「Skydive」発表、音声でPCをリアルタイム操作 応答速度17倍、Mac版ChatGPTから - マイナビニュース",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UTFVPODJVQzNpNHE2RFZPNm1oMFFGcTFhdFpXV2FtNDF5MU85TTdKM2RMX1ZsRjFVNHFfalVVWEtWNTQ4ZXhNRVZmd0hvdVFHNGpmNVNXRHJKaU1t?oc=5",
+      "date": "2026-12-15",
+      "company": "OpenAI",
+      "source": "マイナビニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、リアルタイムで対話しながらデスクトップ操作をAIに任せられる「Skydive」を発表 ——macOS版から提供 - gihyo.jp",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KM3pldG5ZMWswM1BkWi05N2dMY3N0TlVnZlp2azlmc1pGRktrWTN3YnBTM2p1SkJIUWwydFJRdlhwWjVSSFk3RjR0SVZ2b280R1NXRmo3ZUpsSHc?oc=5",
+      "date": "2026-12-15",
+      "company": "OpenAI",
+      "source": "gihyo.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "市場解説 | ウォール街がAnthropicの目標株価を発表。投資家が知っておくべきこと - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOektVTUZIYkFzWGhqWUhHZ0V5a0VTeHczeG04emVEaTE5aG1nTEZWNWctbDFYamJWMWxWYUd4eFVRQmxja2VNNGpXUkpBSzhNaFlxRmlBMER0TFVrcXBvYm5IUjVWcVc1N3E1TlExOHdhMWRWc3hyNmF6Tm81eDYycy1sS2FkdFpWOHFPdVdHdDRoYXdLMXNCeE55V3pBaTlIUUJuSGlLWDhiOUtpMXhTYThNYWd0STJqNTdnWjdkc2s?oc=5",
+      "date": "2026-12-15",
+      "company": "Anthropic",
+      "source": "Moomoo",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "生成AI基盤モデルランキング2026を発表！総合はGPT、急上昇は今年登場したMetaのMuseが1位 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51VUREa1Z0T2o5UDd1SE5WU1l2OXFDNTVpcmhyUGREdjhnTzVVWGk5ekdSSGE1LU5FeE1XYWVQWjFmY0xpYUM4b2FvX19VSndpZlJ2VXhPTmdydlYxNXFsNWdGNlg1a2d6MlZj?oc=5",
+      "date": "2026-12-15",
+      "company": "Meta",
+      "source": "PR TIMES",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "生成AI基盤モデルランキング2026を発表。総合はGPT、急上昇は今年登場したMetaのMuseが1位 - note株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5fbWNucV8yMzJTUlRPX2lBdVFlZXlId015ZmJmTi1jOUVKUmxsSl9ldjVEMFB4UWxFU2VHeFZzd0xLcmtvUHc?oc=5",
+      "date": "2026-12-15",
+      "company": "Meta",
+      "source": "note株式会社",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "FacebookやInstagramの障害、「サイバー攻撃ではない」とMetaが発表 - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55VHp6TzRLNDZDNzEwOGZjenNmRThweElsLUh3V1hIMlJLdTdraDhQM1FiYVlQdDVuMlRZdk5Ub3ZrVlkwbE5pSkhnNkZhNUw0S0E?oc=5",
+      "date": "2026-12-15",
+      "company": "Meta",
+      "source": "CNET Japan",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、法人・業務向けAIエージェント「Gemini エージェント」のグローバル展開と新機能を発表（窓の杜） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LZTNlVEZ3SFQwSU03S3FzWlhFSnZTdFhMZnlQVVlsTjBHbHRqeFEzNVpVUC00c3FJQ25Ud05SV2VQd3VFdFFfUVpPR2dhUDI1NDZRZ1M1dE40WDhFcEhNM1lDT3hxQ1JJLXZOSzFkTC1vWlBQZ29zX0p0ek1oSGM?oc=5",
+      "date": "2026-12-14",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Skydive のご紹介 - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wX1RwSG9ObFZFZUdOZW0ycnVOYlN5NmZHVE5idjZGdUt3M3hLcm5zN0VZUmliRTRvVkpXMDIySE56aEV0MC1meHhMQzlhazUxU0JlN01law?oc=5",
+      "date": "2026-12-14",
+      "company": "OpenAI",
+      "source": "OpenAI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、数学難問「ABC予想」など解決と発表 外部専門家も確認 - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aMmRiWWl6YlN2NkpyRzliMUhzcG9OZk81VFhmcjFmTTJ4MlJJYmVZbmQ1UEZRYl81Mm16Y19VTF92M05ZRUxHMVlFamw2TjdhUTBwc3NjNm12RmZZQWFmVVV5cWtfbENXbzhMQw?oc=5",
+      "date": "2026-12-14",
+      "company": "OpenAI",
+      "source": "日本経済新聞",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言 - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ycm0wU1BNQjE2UEhDTFhCT29JR3RIUU1nOUV2S2hYWmdQRnlTTi1iRTVyMWYwWHlRbTh4clNvRWxwWVZKQmFrYk92aThUUHh1Z0ZvMXRqQkVpWklsSzVPQ0hFRFA3dmwwSWdCRnFBSFhpUlJjNVhlRHZLYk50YUE?oc=5",
+      "date": "2026-12-14",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、話してMacを操作するChatGPTの新機能「Skydive」公開 - BRIDGE（ブリッジ）",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kaGlfM25lVFh2aEo1cm9YQ1hhTmJPdnZOTjZ0Y2JxNWNoZDgzN2Q4dHFMYTJqZWl5YmJjUUV5eVU2eTZkRW9vN2o3a3MyX0hrOGpqTEpudlN3TEZDdFZBVw?oc=5",
+      "date": "2026-12-14",
+      "company": "OpenAI",
+      "source": "BRIDGE（ブリッジ）",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、「GPT-6.3 Astra」を発表 ～テキスト・画像だけでなく音声・動画も直接理解（窓の杜） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TY2JGWmtCR1FNSVBMVjc0SUZLT28zWjdtdkd2SlF4NXdaM0htZUpldkhxd3Nweld4MnJjd0k4NV96QnVaWmZXUXhFRGY3TVJjZHhRM2J1RzlFSU1leUVrakx3d0RYeVljanAzUGo5RF9iT2ViWG5vb3BjYzFQVGM?oc=5",
+      "date": "2026-12-14",
+      "company": "OpenAI",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、macOS向け「Skydive」を発表 音声でChatGPTを操作、17倍の速度でコンピューターを操作可能に - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zc1lRZkFJVGtCZVFjSks2UjlFdzM3Ti1iSVY2RzBDWkpSOGlHZVc0SlBXaFpPYS1rZzIySmZ4RzRSLXJtMm1VaHYzcTZ5VTFWSU1rbTYyTlZEdHNnNW5MeVRyb2ZqQV91NHFnNGJFUC1zVVlH?oc=5",
+      "date": "2026-12-14",
+      "company": "OpenAI",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AIを「試すだけ」から「現場で使える仕組み」へ？Anthropicが1万人育成のプログラムを発表、自社案件の実践まで見る仕組みとは - DXマガジン",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1tOE1wYm5nVS13MHMxeHBZUDdVNUhYV3paTkhZUXl5OXdCNUZVeThuYlR3UWNEa0NZcEs0b09FVHVyOGVBdHZKNktEWEw?oc=5",
+      "date": "2026-12-14",
+      "company": "Anthropic",
+      "source": "DXマガジン",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、秘書エージェント「Claude Duet」を正式提供 ～日本を含む150以上の国・地域で - 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yWWhqNUdMYzVnS1ZISXF2M3QybDUzZGZGMlNSWVUwZjRJOVpHMHcyTi1vNG1CektoWXpNSmM2Z1pOOU9SekxnemlsRDRwU3NrTVl6WjFBV2tEMzJYTWI0R3I3NDU3THQy?oc=5",
+      "date": "2026-12-14",
+      "company": "Anthropic",
+      "source": "窓の杜",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、Claude Mythosがユーザーの編集を無断で元に戻したと発表 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMENXRDNRbXQ2UHJPUWNaMnhjZi1FSGxndFk0SzNxS0syZ3ViQ3F5VVkyMU93bmdrN1BwUnZQZXdsQ1RJUWNsbmdQQVI5QzRGaE1KYjFVOEVMZmliX0VVTUlQaVhJc1ROWmQ4aFY0anRJQXVxQjhwMVV1RHZVMnBzOFptSWV2WVZK?oc=5",
+      "date": "2026-12-14",
+      "company": "Anthropic",
+      "source": "Pasquale Pillitteri",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "更新：MetaのAI「Muse」に障害か、13時過ぎから「ウォーミングアップ中」のまま利用できず Instagramにも報告が拡大、公式発表はなし - テクノエッジ TechnoEdge",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wd0tpRmNrdm9oMUlzN0RrSFJOekNIOEVWSGZ2X3g2Z2NpZ2FDcW1nR2JLOVVLWjl2MkttMHp2b3ZxRlRQRVh6cHRqM0hMZld3aEl4LUI4dmV5NDAydWhyYTIyTk5QLW8?oc=5",
+      "date": "2026-12-14",
+      "company": "Meta",
+      "source": "テクノエッジ TechnoEdge",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "クリックのない広告って機能するの？ Amazonのエージェント型広告と課題 - DIGIDAY［日本版］",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTEtJek44cjdPZUFrNDU5V3dsUEdlRG14alpsWFFYRW8wZUFFRWtVeGhpM1lVQTV1QUlXVFNiT0FycWVfRVUwaUFoZmJ3RkhHTWpSdWx2TXlZWU5qdklGcGJDSmRhdUhJY1dIckd0RnIweFZtMVcwWkZkY3RhU3phUnJmRUZFWm9qNEk2dkpuMzd0UUJzT0RNbVlueWdmRDJXc0VBeG9OZzBfcDNyVHc?oc=5",
+      "date": "2026-12-14",
+      "company": "Amazon Ads",
+      "source": "DIGIDAY［日本版］",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、新フラッグシップモデル「GPT-6.3 Astra」を発表 音声・動画を直接理解、APIに最大24時間の持続モード - Ledge.ai",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XdExxSFg3eWVlRTR6bHJuN1lwazVrTE1XbnZtQnp2anFOd0FrSFZLVmx1OFBYc1U0Mk5MVlluNVNMTmhRbm9QeWpSNnJGcEZhMTRJdnVyRXdYUQ?oc=5",
+      "date": "2026-12-13",
+      "company": "OpenAI",
+      "source": "Ledge.ai",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "SpaceXとTeslaの合併協議、発表寸前で頓挫 再協議の焦点は - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObzBuai1RLWdwNzlCcVhoclJNNzZHUmhuWEJ1Z056N1hYSGMwUS1aeENCeEtObWc4c2pSRWk0ZTRaNDk4cWhpTDJmdEdzNmZ1UDZJcU9iUks1WElTNUJHVzhfTFVmQ3JQSklBbDBMWTd4eERSZ0pxNVJnWTBROHZBQ1I2cG5LSlpLRHh4aXB0R2x4cUVoOVNLUWhGYllKSjYy?oc=5",
+      "date": "2026-12-13",
+      "company": "SpaceX",
+      "source": "디지털투데이",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TVerとSMNが連携、地上波テレビ視聴データを活用した広告配信メニュー「TV×TVerクロスターゲティング」を提供開始予定 - Brand New Creativity",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvMUI2eGhJeFZNc1lic0Rha0YtYkJ5Y3hyM3NnZmJDdDlrcEZZNUx4dTNWM1JKUTNqamF0WS1zbF8wc3FwR1FTNndlTVhsalRpa0M5VUtWaXQ?oc=5",
+      "date": "2026-12-13",
+      "company": "TVer",
+      "source": "Brand New Creativity",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、GPT-6.3 Astra発表 音声・動画を直接理解、API料金は据え置きの入力8ドル - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvUWJjZlM1TU4tSUg4UkNYN3ljSmFIb2Z3ajJEcUNldEozb0twXzA1eTF4d0w5NnhudDk5S1ltckE4cWw1YUEySERja3Q4cldBQzB3?oc=5",
+      "date": "2026-12-12",
+      "company": "OpenAI",
+      "source": "ビジネス+IT",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、フロンティアモデル「GPT-6.3 Astra」を発表 ――映像と音を直接認識、Codexには持続モードを追加 - gihyo.jp",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54ME5OOFZlMERHc1pWM1ZJQ0JPdjlOcWM4OVNsODhpMzhaUXFjdEpJbTdZMUlMby1JeE1SWlowSkJSeVpQSW9vbjNtS2FvNndsTnVMMWY0QkVtZw?oc=5",
+      "date": "2026-12-12",
+      "company": "OpenAI",
+      "source": "gihyo.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIが「GPT-6.3 Astra」発表--「我々は復活した」とアルトマンCEOが宣言 - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XcWFxVVYyMWIwNDJWVUotODFjV0dEM2dIVl9xNzBkaEJRMjkxZmRlTGoyQzhKUi1VQ19rbnJoQktNa3hQTklvM3d6TXdFMWU3ZFE?oc=5",
+      "date": "2026-12-12",
+      "company": "OpenAI",
+      "source": "CNET Japan",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "来週の注目ポイント（Anthropicのロックアップ解除、PPI、マイクロンおよびオラクルの決算） - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHJybzY1a1RBYVlBSXFQUGhSQ2k5bGhsRkRuWldoMG9SY3pZcnp4cklQazg3ZEZoZ3VCVmZQTDJxSDdhUmtubWlGbEZJZWN5YTRCRXlnZnNvODAtc09DMXY0OVRHSmxyamFnbVhzaE12UWt1RXAzNlo1d0hGS3FfTE1ndjNnbmJmb2ZZdWVlemYxcDRBZXlXQkFJNzViYldjaUZoTm1UUUFwZm5vS3BIXzln?oc=5",
+      "date": "2026-12-12",
+      "company": "Anthropic",
+      "source": "Moomoo",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表 YouTubeの字幕も高精度に - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TWjhZQnhqZjl5TzRvcVJxVG1BS19QNlhyOXkzZDJHYXFGek9OdzFaMzN4MFM0aXdSdnFfNWNjcnhIZWlFemFiYkRNU25nYlAwaFY5TjJOYldseEdXLUpJbEkyMko3aHc2SVE?oc=5",
+      "date": "2026-12-11",
+      "company": "Google",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Googleの企業向けAIエージェント「Gemini agent」全世界で提供 AIに専用アカウントを与える新機能とは - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qeE5ESm1vMkFGR1BDLUh1d0dSMmhWUVoyQVhxRURqSWYwMGo2Qnc5azRnaUZweHdQRHpadnQ3ckZOQnNndHpROXNIbURaNTVpdXlPbTBuekF2WjZqNFpUSnE3Y056U0hsWFJHcnJaT2Y4Tkpa?oc=5",
+      "date": "2026-12-11",
+      "company": "Google",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Googleアプリの「検索 Live」に新機能、音声会話しながら手順や店舗リストを画面表示（ケータイ Watch） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tV2JJX0RCXzNUZ19Wb1NjdVFpQW9qc1VJb3pkMnhrN0JUOEZFTlFOaEJRdVZtZDFzd1JMNHNKZ3NobVdJVTJzSkxUbmgtSUl1RUl2VlFpNk05M2MweU1iM1I0MTR6TXQ0UU9DY2RHLURlTl9EWUt5YjdsNFJEVWc?oc=5",
+      "date": "2026-12-11",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、Gemini搭載スマートグラス「Intelligent Eyewear」の販売開始を発表 70言語の翻訳に対応 - Mogura VR",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kNm9YZEh5VXYzTXhHeFM5dVc0SDJzZFZLcHMxd09VejU4SGFqVUk5WktkTXBVRGc3LUJhQlJzMkp3clp6ZHpMQVJkdXg0Q2tobWJRdjZsUm9OdURSNlJMZFJQOVBwRE5xVGhR?oc=5",
+      "date": "2026-12-11",
+      "company": "Google",
+      "source": "Mogura VR",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、音声認識モデル「Gemini Transcribe 1」「Gemini Transcribe Live 1」を発表（窓の杜） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5TGkwZ21oSkRxSENlOWpMN3VGVVNObXkwcEVOam51cE5GSlZvb1dIVGRBeThJMjZtT3FwOUJoTW1Yek5STWluMFA0UmJkdHpjVjIxUmg5LVRIemczV2ZZa0JqNU5RV3IwdVNIM0QydFZPLURkc0lzcUNSZFN3VlU?oc=5",
+      "date": "2026-12-11",
+      "company": "Google",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAIとAnthropic、暗号技術の弱点に関する共同声明を発表。耐量子暗号への移行を前倒しし安全対策強化 - AIsmiley",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53SWFaNUNkRHBKa1ZTRTBZRzNFZV8xY25IeWNrVGZzYTViX245SVVvNXBfaVpTaUlrdG1mSWVXcmJyTC1TQWExbjJOY0doMFZBTVJPRm1ocEtucVVEVi1OMzdvTEtjczlqRG9wVjlJMG1yQWM?oc=5",
+      "date": "2026-12-11",
+      "company": "Anthropic",
+      "source": "AIsmiley",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了 日本でも有料プランで利用可能に - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14cURoOXFaS0RBcTNRNXVreDYxQWJlOEhaMzBuMGhSMjlOY2dCZUJpRkFYVmk3eXNSMTNpQkpQRW1TRm1YOGFVbE1lWmN4cGZaNC05MjBJOEg0X0ZueUtZTFhIRWpURkpPY2c?oc=5",
+      "date": "2026-12-11",
+      "company": "Anthropic",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "研究者6名がAnthropicで発表「AIが大半の認知タスクで人間を超える確率50%超、2028年末までに」— 加速を止めるのはアイデアの枯渇かウィークリンクか - ai.freelance-job.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13MG1rdVV6alFDZ0tKMG55M0p6VWdPTHVhNVJ5ZEdsQmxLa3IxQWdlc0JiWGlQb2NTbTBENHVKS0diM1BZT29ZbVVMam9OVkdHdFlybi0yaXpVUnprLUlJSEJSdHotMUpLTm5XcDRB?oc=5",
+      "date": "2026-12-11",
+      "company": "Anthropic",
+      "source": "ai.freelance-job.com",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropicが上場完了を発表？株式公開の数字とClaudeのサービス変更・注意点をチェック - DXマガジン",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KYWJQNWFFQ0lKbWRUZE5RVTliOUlmSGNlV0Y4bWVtSEVDeTJzTjAzTDdnVlpjY3RCV1lnMlRPQ19uWGQ1c3BNZlVBT25qWV8tVkE?oc=5",
+      "date": "2026-12-11",
+      "company": "Anthropic",
+      "source": "DXマガジン",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、広告クリックから直接LINEトークに誘導する「チャット誘導広告」提供開始 - GameBusiness.jp",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wdU9RQUNaTWF3SkhFOWttV1JFRVJsQTlXRWVod0NvSTZwbDdMMFhldVhsM3BUbC1uSkkxclFNTHRVaHdXNVVqRUV2YlctNHJHcllEaFZZVzhkRGdPejNJcEQzVTBmMlU3?oc=5",
+      "date": "2026-12-11",
+      "company": "LINEヤフー",
+      "source": "GameBusiness.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフーが「チャット誘導広告」を提供開始、広告クリックからLINEのトークルームへ直接遷移 - Web担当者Forum",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aQlRrUVFTNW5RLWFVWHpDX3JRajZkdVZmLVpaa3hESk11cGxsbzljNWxQdWM5enVpOFB3RkZSQUFPc0hMaDRoOHYya3l2LW00ZWZKdElxTS00cFE?oc=5",
+      "date": "2026-12-11",
+      "company": "LINEヤフー",
+      "source": "Web担当者Forum",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、広告からLINEのトークで相談できる「チャット誘導広告」を提供 - MarkeZine",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NdmtpYjA3R3dIbXp4Y2Y5Wm5lQmV1NXRpZF9FNlJ5U2NyUnZWaS14OHJpRG1kRlBmMEE3TURBX0k5Z2dxNkJZcFZQZ05kWlk?oc=5",
+      "date": "2026-12-11",
+      "company": "LINEヤフー",
+      "source": "MarkeZine",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフーが「チャット誘導広告」を提供開始、広告クリックからLINEのトークルームへ直接遷移 (Web担当者Forum) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNXJuZVhxbWUwVzlyMTdTSTY1Vm5aR1lob3NyQ0w2dXozUG93Wnh0WHE5WFFkRG9Cbm1KaXpvZ283b1hSczFEbXVwazNXZmtZWENpeV9xZjFPS1hVMmx0bGtlUXpJRk85THhra0Yza1lFMnlIdC1SUHNqZzdjRjNXNktvbUVVUk9IZm5wVGZ3?oc=5",
+      "date": "2026-12-11",
+      "company": "LINEヤフー",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "DYM、LINEヤフー登壇の「リードナーチャリングの最新手法 セミナー＆交流会」を12月18日（金）に開催 広告で集め、LINEで育て、データで広告に還す方法を解説 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvMTg1Zy10U1FySHNlUHVVdFIwY0VfWGNWR3M1SjBjaFpoWkxiMHpMZmVrSHI5TnR2aWsxd25LajBnZnNWenpPUThGUmluU0FSaHo2aTJ2WklqWGI5U0d0bUwzNnNjRHBOMVFn?oc=5",
+      "date": "2026-12-11",
+      "company": "LINEヤフー",
+      "source": "PR TIMES",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、広告クリックから直接LINEトークに誘導する「チャット誘導広告」提供開始 1枚目の写真・画像 - GameBusiness.jp",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5scnBrOFpSYUNpMDJiakVhWjlSNHZsaXpJR3JMUnRzSVNMWVhlT0lZUi1vaEVTT3ZxanYzMFh1R3MxZ3RJSjBXQ0Q0OXRwRm9Nb1FPcDV6TnFtclZqb2xpdlNyTV9aMVQ3MjZnaDV3S0hWTENqNUtv?oc=5",
+      "date": "2026-12-11",
+      "company": "LINEヤフー",
+      "source": "GameBusiness.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "DYM、LINEヤフー登壇の「リードナーチャリングの最新手法 セミナー＆交流会」を12月18日（金）に開催 広告で集め、LINEで育て、データで広告に還す方法を解説 - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JRE56NVpZQUNnNDhzNU9udE5oRDZ2UFR1TldGRWl0VWtxdkI3eHVIaXZ6LVljUGJENzF6QktGVEN4UzRqVGVYdDM0MDBqUVhhWG9iMnVjcHpXckk?oc=5",
+      "date": "2026-12-11",
+      "company": "LINEヤフー",
+      "source": "朝日新聞",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Gemini エージェントを提供開始 | Google Cloud 公式ブログ - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRGNqaHh5TE0yUUpuX19vQ1gtZTMxYzVid0JDSndSM2pjV0Z6dHpkT2ZiRmZxTmhmU3p1eUNRMkVMcXlyUUhEa3pHQlJhZm1YX2VNMmloczQ4U0dBTFRlV3phcDdJQjhsOTE2U0hNTUxxNzFiYkRHb1NrY0FNdmdRVkxzRGFydlFpYjg3NQ?oc=5",
+      "date": "2026-12-10",
+      "company": "Google",
+      "source": "Google Cloud",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、個人・チーム特化型エージェント「minis」を発表 「Gemini エージェント」提供開始 - 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zQ1VtZFAwb3hrVGlkWl9zVHYzLWEyYkZXSHV4enl4M2NLMXRBNkpkQjFleXg2Q3JwcE83RUQtYktlVW54TUJ4UXVEb1lFZDNpNFJld1dGTzg3bWRiNk5OYVppNA?oc=5",
+      "date": "2026-12-10",
+      "company": "Google",
+      "source": "株式会社インプレス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "「Gemini Notebook」がGemini 4に刷新、誤回答が93％減少 Google発表 - CNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRQXQyNms0YlZBRGkwMXI2MWxWY0pqUkJtWEFRQ1JobWxIU2VSVlJka3o3UnprLU1fMVJXMnc1T2FLTUNJLVFuN3ZqdUxVMHkzRmc?oc=5",
+      "date": "2026-12-10",
+      "company": "Google",
+      "source": "CNET Japan",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Meta、最新鋭の軽量AIモデル「Muse Ember 1.1」を発表 ～12月15日まで無料で試せる - 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zYWRDa1k3WGduTzl6Y3hWQ2pOTTYyRWE3T25na1JDa1FNejF2ZWl5U2FuZG9KMmt5Qkw5M3ZXOXQ1WTVsdGhqSzJNSzhORTE5U0VfSmpxQm45WE5NeldNNFZVYWU0WUNf?oc=5",
+      "date": "2026-12-10",
+      "company": "Meta",
+      "source": "窓の杜",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TikTok Awards Japan 2026の受賞者を発表。全11部門が決定 - 株式会社マイナビ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GbVNrQ1pGNS15UWNwZDE0WlNYdTdBR1IwaTJ5SHFvaWgtcmhuYmszaTN0ZHhxeEVxSDMyZWRBTjJYYWljOS1XNUQyb3pMeURaUkNuMU0xc1ByN2JzUEJ3?oc=5",
+      "date": "2026-12-10",
+      "company": "TikTok",
+      "source": "株式会社マイナビ",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TikTok Shop Japan、「トクトク大感謝祭〜年末SALE〜」を12月17日より開催 - Newsroom | TikTok",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVmNMT05TQjJzU3V5eUZ5WmJiaWxwdmxRWXpTNWhiUF90MjRST3dacjd0a0NBUVNaaGI1dnZRci1NbmRCOUw5RGlMR3lhNlJnRXIwaXhXdHR3SEdMa1FfX0MzVFpJc3dBWTBFeWFQcVM4SVhYN3F1S18wUHZPUGZRdU1zUGl2N1VHRnBVWUY4SXJOWUNWYkE?oc=5",
+      "date": "2026-12-10",
+      "company": "TikTok",
+      "source": "Newsroom | TikTok",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "【LINEヤフー】広告からそのままLINEで相談できる「チャット誘導広告」の提供を開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SMm9yY3dONmNSYzRmVml6UDBzcl94S08ySjZQUS1iSU15bmhwcFJTTkJkY0p2aUUySnBvZlZiX1Q1V29FRXJPOFJidjctY1VTelJtVS1Bb0ZYWTdfM3VHMXRBaVdtQXRVeXkw?oc=5",
+      "date": "2026-12-10",
+      "company": "LINEヤフー",
+      "source": "PR TIMES",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、広告からそのままLINEで質問・相談できる「チャット誘導広告」を提供開始 「見る」広告から「対話する」広告へ - AMP[アンプ]",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CZ3A3ZlRNTE1EcjNBeWJOWlhEdEFPLWRkc0x6WkdBU0tUODZlNGkzbEdVdExfZzNkcDh3MkFkRkRLZV90Tm1iMko5Z1NybjVrY1lr?oc=5",
+      "date": "2026-12-10",
+      "company": "LINEヤフー",
+      "source": "AMP[アンプ]",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、広告からそのままLINEで相談できる「チャット誘導広告」の提供開始 - gamebiz【ゲームビズ】",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9CRUJaVGpLV3ZuN0ZWdnhxY3ZJTmNWQ3ZwM3ZTUHRJSXZtWmpxQ1FieDNqdS1XR0NRVXBxT3ltYnNpXy0z?oc=5",
+      "date": "2026-12-10",
+      "company": "LINEヤフー",
+      "source": "gamebiz【ゲームビズ】",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、広告を機にコミュニケーションを開始できる「チャット誘導広告」登場 - 通販通信ECMO",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EbUluTDUySnZqWUtQZlVYUjJGSUZLQXEwcjg4SEJwS3VGaHpENWpTV2dGX3FrNEI5UHBhMUN5V18xVXQwSkpUOXZQbW9fLVhHZk1rQzVR?oc=5",
+      "date": "2026-12-10",
+      "company": "LINEヤフー",
+      "source": "通販通信ECMO",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフーが「チャット誘導広告」を提供開始 友だち追加前でも広告から商品について相談可能に - コマースピック",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1Zm92MjlGWWVMM3JxbkZ5QmE2eElaYk9USTF0RExKSmJFcXI4RkNaOGFoY2M0T2QtZWFmTXl2dW5qNU5EQjZrcnRTRkJtNDM1OTgtaHhJdw?oc=5",
+      "date": "2026-12-10",
+      "company": "LINEヤフー",
+      "source": "コマースピック",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、広告から公式アカウントのトークへ直結する「チャット誘導広告」を開始 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVbFlHZkNHcUZMTmpSbjZMQjdsanNjVVl1Vy1HM0pWS3RyTjBUSWctaVNRdllIZGI5Q1U5ckJDZUloLWd3cHVEV1R6SHZCTUdXcGdYYURlU0ppNFZqRmFpMlJCa0ZIWU5xTkNaT29xYWw3UHhm?oc=5",
+      "date": "2026-12-10",
+      "company": "LINEヤフー",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "【LINEヤフー】広告からそのままLINEで相談できる「チャット誘導広告」の提供を開始 - Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY2hLWThWODFuMzVTTnlOU3JhbUZsSEZ3VnRFVE4walFiYVhZWmNEbU5OSWtmSXk1NENJYzJCeHAwcFpxZmNOZ3dPYTF2WVZ6NVExdlpOQmhfQmFLeDB6QjhoZ1o0UkYwZXpMVUpZNXpUM3lTQTVWM2FWamxXdmJSc2pITQ?oc=5",
+      "date": "2026-12-10",
+      "company": "LINEヤフー",
+      "source": "Excite エキサイト",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CMV9uMXZHbjdWa29OV1AzVkJ4czNmdEltelZ4ZHZ6cXI1TXhUcU1wMXVCWTZtSmhvbV94SElMZWxlRFZmaEc2S2xtWTJObzBXQVlVa0lVTmwwdUlIQk9iOVRsN0xDdmhyV0E?oc=5",
+      "date": "2026-12-09",
+      "company": "Google",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、「Nano Banana 3」を発表 ～画像をレイヤーへ分割、被写体ごとに編集できる最新鋭画像モデル - 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OTG9LTWZ5SmFjNUV1RGtkSWw5ck4tYlJFWWpiWTdsUmdwMjFXd2M5ODN1ZmZJS0ZwZDBxN3RnV1lXamFRcnNKTmdvdVZLSHNuZDJMOWdBb3dQelhCT043RnZrV2tuZmct?oc=5",
+      "date": "2026-12-09",
+      "company": "Google",
+      "source": "窓の杜",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "2026年Google検索ランキング発表 1位は「ワールドカップ」 岩手5位「おともない」長野4位「ねこ」の正体とは【Nスタ解説】 - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCckFLMFVWVmJWQ1hNTmxKcHFSUEd1WEpjX3JUYTBTdDZoY3JoSUZOVWZuUGZmMkxnbzAyRnFURWNHTHk4MVVkbkVKSjdiUHMxa013Sm1Dbw?oc=5",
+      "date": "2026-12-09",
+      "company": "Google",
+      "source": "TBS NEWS DIG",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Googleの新画像AI「Nano Banana 3」発表 無料ユーザーも利用可能、写真の一部編集や背景透過に対応 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zV3RnY2FWUy1LMEhOcmlYd2djbTZJSWpVQ3loWnBEc2hLUDV4NXN2dVIzZkFieHhMczAyNmlyOFcySDlpWERJM1QtOWNlM1U3dlE?oc=5",
+      "date": "2026-12-09",
+      "company": "Google",
+      "source": "山陽新聞",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "2026 年 Google 検索ランキングを発表 - blog.google",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZ3VDdVBMWVhfTTRMckx0VXNPdm4zaGNfZWppZUtkMVJyNVo0c2hkSkhoUDREcDJJUjBlX3JfZDBod1ZORlZVSlUxSDlKR0p4bWJISnZ4T2loVl9pQjJCR1ZXQWZOemhRUlJJb1VWNG9NX0JOcnAwWGlQVVo1UFJ6MDUyMG4zZlk?oc=5",
+      "date": "2026-12-09",
+      "company": "Google",
+      "source": "blog.google",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "2026 年 47 都道府県別 Google 検索ランキングを発表 - blog.google",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTUVhajRoSGRuNGYxMXcxeVJGMVZSYnFlV1VvZ2dLRmlWZzRybTl6R1NqNEFjd0dwZFRjYXVwNDJjOFJKUVlnaUc4a3MtZE91ZFA3WERadkJ5YlN6QmRGZUp2enUxVHRodWpmeGN6aHo5ZDlnMGkxam1FOVJQUVhNRmVrZWFMV2lRZWktZE1HelhaTEQ3OWoxMUdn?oc=5",
+      "date": "2026-12-09",
+      "company": "Google",
+      "source": "blog.google",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AnthropicがClaudeを用いた暗号解読手法の研究を禁止、利用規約の更新と安全対策の強化を発表 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQWxIejJ3eGcyTjl3SHNqSjFWR0NkMUFDX3lrVGxYblBBcVdNT3NVZmNqdHZmWnR6UTUtbzFmX25YWWtzSlBDelVsZlZlUDJSaC00N3lYRXZiUGJZODlZRTA1SXFvbFVNazR0S2paUVJoOTBYNHhnWnhOMldHeWRES1h3?oc=5",
+      "date": "2026-12-09",
+      "company": "Anthropic",
+      "source": "GIGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AI「Claude」で数学の難問「ABC予想」など複数の重要な予想を証明したとAnthropicの研究者が発表 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfWmRrcmVMOHhMZXFhSVhrTDBad285ZzdUNEVWbnBGNkN2WjdYeHlIZGxrSXo0SkJpeFI0azRGWGFMUzZKOGVOYVh5anVoUkJ0SDh0ak9DWFhZSnNnYl9wZ251azVRS0JmNlE?oc=5",
+      "date": "2026-12-09",
+      "company": "Anthropic",
+      "source": "GIGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Instagram、テレビ専用アプリを日本でも提供開始 - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tdEctbmM4X2lzUHRDZHJSWDNPVmZlS0RkS3Z4RjNRcEI3NWRpR2FlMzFqalZMUzRvQy03REpfTW1xY0NyXzZaU19xS3BCNmhUdEJ1dTE3TFJEQWFsVWR4Y2ZrVTEzU3JGcGFLWGx2MFLSAXZBVV95cUxOVG42cUxfMzlueWt5dTlpT05JOHJIdExuTXFSb0o0SEpMb1F2N0xkUHlFZzRtb0g5Qm5PQ0w5ZFBURHB0OTRwYlBUSElLamVJclIwaFhRZUVvLVRwSFhlNkJLVUxsWmF4Q1BmQUdkWndmRTZWUlpn?oc=5",
+      "date": "2026-12-09",
+      "company": "Meta",
+      "source": "Facebook",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "国際天文学連合が「天文学への脅威」と声明発表 SpaceXの衛星100万機計画承認を受けて（sorae 宇宙へのポータルサイト） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RU2x0NXBkSm1WOG1qZWZsc09pWGtKWWg0TWJnX2pBcElTMkJQbTR4M3JuSjJreWhQbUlJS2NOLWVjb0EzTGphRjViajloQWxMYkU3cW9qMThEY2hiWS1zeEtyOWFLUjg5aHEtUEZzMENIcUxPczNzZ1Y2aTdKQW8?oc=5",
+      "date": "2026-12-09",
+      "company": "SpaceX",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "国際天文学連合が「天文学への脅威」と声明発表 SpaceXの衛星100万機計画承認を受けて (sorae 宇宙へのポータルサイト) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1hZbUZQTm1CeHg0NTJ5VmgtLVV0M29kaXBwM0JKYzFUQk1SR0R4WkRtMngtemdyaG1SbkpvM3ZreGhBNF9WQlprR3VBMnVvc0J2bnhrbmhxQUFMaS1INWR4TUlrejNLdjJqWjJLTmtZNVJMeEJNNk9tUkN3VV9rRmdJZ2F5ZERmMUh2emh3?oc=5",
+      "date": "2026-12-09",
+      "company": "SpaceX",
+      "source": "Yahoo!ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TikTok、2026年ランキング発表 グローバルトップアーティストはCORTIS | ニュース | IT×エンタメの最前線を届ける - MEDIAMIXI",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE01TFpfNDFaSnl5N1lIY3hoTTlHNVhma2dmdXJPR3JfZnlQbXRYMHI4T0h3YkZjdlRsMEgxbUdUTHVoUFZ4TVRJ?oc=5",
+      "date": "2026-12-09",
+      "company": "TikTok",
+      "source": "MEDIAMIXI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、「LINEヤフー広告 検索広告」におけるアプリ訴求広告の提供を順次終了 - RTB SQUARE",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWaUpxdFNBYjNWUEhIM2s5VVRzTWFDUHp3OGRrSmpGVWhkVE1VdUg3RmlvaUpsUGdEVm45YlhCdjdaRWxEYzJnb1Z3VDlTUQ?oc=5",
+      "date": "2026-12-09",
+      "company": "LINEヤフー",
+      "source": "RTB SQUARE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表 - Publickey",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvT3VqQl9DN201cVU0d29TUlhxaGxYY2JDX3A0QzlsamFhQjFKcUFXTS0yU1pNQkhjaVhTMjNOcDVXOHBLNXIzdGg3ZkpBRlhKS18zcEZJQ05RSGlJOGQtS3NKS0V4Y1lsdV9peE53dWNsQThFMUZUQ24zdEY?oc=5",
+      "date": "2026-12-08",
+      "company": "OpenAI",
+      "source": "Publickey",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AnthropicとOpenAI、未公開モデルの試験で暗号の弱点を発見し米政府に報告 - BRIDGE（ブリッジ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PUmNVa1VoaWk3UFd0NUlXeTVXTzNEQi1zY29LeDZ0UWJoTXhrWnpyTjIybC1LbUF1R0Q5b2NUb29kTGRVb3FBaHg4SzhFYTY0QTEyejdGaTRhVVpIWlk1WEpHc01Jai14WUM2Nml4TG04WEtPVGhmNW81WVJkV0U?oc=5",
+      "date": "2026-12-08",
+      "company": "Anthropic",
+      "source": "BRIDGE（ブリッジ）",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "SpaceXとTesla、合併協議を打ち切り 評価額などで合意できず - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RSURDaEhoWGl5MW5CRFFwX2w4WldoOEkwNi1kYlN2LWd5SlFiWGxWTTI3UUNhTzhZMXF6TDgxOUJtdkQ4VW5NbTBSWnNTOEhVa2JQNmpvQjhzMWpQbk90TU0zcTFPSGJFTVE?oc=5",
+      "date": "2026-12-08",
+      "company": "SpaceX",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "国際天文学連合が「天文学への脅威」と声明発表 SpaceXの衛星100万機計画承認を受けて (2026年12月8日掲載) - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3V2FadS1FdXdkU2drc2dXMHFMTlJCRWNLbWt6eFN3VzZRcW1fZkJpWUF6R0hDLVFXU24wSE5Lb3FsVmZpTk5CWmVRZWhtR1otdGV1bmFJYWxNZGZmUnc?oc=5",
+      "date": "2026-12-08",
+      "company": "SpaceX",
+      "source": "ライブドアニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AnyMind Group、ブランド企業のTikTok Shopマーケティングを支援する新機能「AnyTag Affiliate」「AnyCreator Affiliate」を提供開始 - AnyMind Group",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9McExJX182QzdRc0x1b3FWS1lOOE8wOGMxMlJlR2hocFRuMjREVU5sdVRyaFE0UjQySy1MSU9qdGc4NUFfVG5HcmYteC1MdTdRSFBCVWF5NWtobWN6Sy16SUhYUy0wYzRDQnlSdzJQRzRlZlFIYTM0?oc=5",
+      "date": "2026-12-08",
+      "company": "TikTok",
+      "source": "AnyMind Group",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google ChromeとMozilla Firefox、耐量子計算機暗号への移行加速を発表 - INTERNET Watch",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QT0RhVDhLTDdHcE5yRmIzY1ROV09GaVpMNkltdWt5UTB0dFd5cEJrOW5DQy1HS2tBR0VRN0pGR3N6cHVBREFUVnBJazJnYnBaMWtnc1d2YzNFN0VjOWNidkdfT2dJYnhHb2lj?oc=5",
+      "date": "2026-12-07",
+      "company": "Google",
+      "source": "INTERNET Watch",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "SalesforceとOpenAI、「ChatGPTforce」発表 ChatGPTでCRM操作：saleszine - MarkeZine",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UeENiUkdyTElkM2lwRGs3X0pQQW9ZNkYyVmNmQXU5M0VCRzBvR0t5cFRRZkw4QUNGclcwYlJMcjNRN0hZV3pwQXJ1Q1E3WGc?oc=5",
+      "date": "2026-12-07",
+      "company": "OpenAI",
+      "source": "MarkeZine",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "【破談】テスラとSpaceXの合併交渉が打ち切り〜$TSLAは1日で約10%下落 - Touch Lab",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Fdy1TRnBrMVpXcXE3OEs0SFdhWVh4dE10cU9CRHRUb2J3VU9TSkNNNGhDOU5MbjhNdTV1bXYxQUdXcHVMTmIzMTdGc2sxT2YyT0Z1WDZRd2hpM2VOVVlUby1mQzlDaENYUDlEa0s1b1JmWEE?oc=5",
+      "date": "2026-12-07",
+      "company": "SpaceX",
+      "source": "Touch Lab",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TikTok、2026年に世界と日本で最も人気を集めたアーティストや楽曲、音楽トレンドを選出する「The Year on TikTok 2026 in Music」をグローバルで発表！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16ZjZLb2RIbWhITWljUGpQRTBnS3VlSk15TWNBcHhlNWZnc1VpRjVIVU4wb0htSnluUVBDR2hBUkYwdmdtRXBBNEFEb0ltRndMWWNkQ3pMNVdPbVBmTG9jN0Q3UE5YTmlJMkRJ?oc=5",
+      "date": "2026-12-07",
+      "company": "TikTok",
+      "source": "PR TIMES",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TikTok、「The Year on TikTok 2026 in Music」発表 日本のトップソングはサカナクション「夜の踊り子」 - 音楽業界総合情報サイト",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HYzFBXzYycTJkTTZRdTZJd2g5OW1ZdGJiblp2eWFVWGlVRWpwSDFGcnNHcDI2Y19jbnFUQ1o0UmR0SHdkYktoZWVlazBwNkxNQUlNeQ?oc=5",
+      "date": "2026-12-07",
+      "company": "TikTok",
+      "source": "音楽業界総合情報サイト",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "ILLIT、ATEEZ、CORTISらもランクイン！「The Year on TikTok 2026 in Music」を発表 - Kstyle",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDMWszaGhsNDdVUy01RFF4SHpHQWJZQjJyNDNMbFhVTU15LW5Mamo3RlVBR1QyalUyUk9aZ0gyQV9rRmZHclVNdlBVQ2h0WkNkV2NTV0hlalhRVmdS?oc=5",
+      "date": "2026-12-07",
+      "company": "TikTok",
+      "source": "Kstyle",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TikTok、2026年の年間音楽トレンドを発表——国内1位はサカナクション「夜の踊り子」|プレイリスト＆カルチャーメディア - DIGLE MAGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5S0tZTWVtN0dHcGpXXzNKbnh0QkNJSG1GUEdlUFZOZHZBQVNpdDZBTWVVOUtIQ003MEdheDRsUVllM25ZcGVhd2wwdw?oc=5",
+      "date": "2026-12-07",
+      "company": "TikTok",
+      "source": "DIGLE MAGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Amazonがオープンウェイトモデル「Ergo」を公開／Googleが「Gemini 4 Live」と「Gemini 4 Live Translate」を発表：週末の「気になるニュース」一気読み！（1/3 ページ） - ITmedia PC USER - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tb3FVemtzeUxfdG84azFfNjk4ZGo4QzU4dWExNW4zaEJTS3RNQnNzaTFEV1E5UHVmSmhhTXNVQ19ORmlmcnFldDB4STV1a1pXRWlzY0toUHBnU0xtT2xiRG1GUFRrNjB4R0JfaXNEVdIBaEFVX3lxTFBCNXVfWThkSG54cXpQZ3ZrNzFRbENXSmlzSUJTWmI0RGMxRms5eElWM0h4QXVUVURIUXlqS3hQVXMxNGVFLUItWnRMU1pLVFFZWDd0MGRSWUExMW9GVWtjZHl6MHhpZWp6?oc=5",
+      "date": "2026-12-06",
+      "company": "Google",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdjc2WFBqSkZheU9aYzRDMzJCTmxMYmhzVW5wMldfY0hSRjFyejJSQ3BwWFpRcTBFYXZXUFBlZTZOOFZYU2ctTHRDYUFBbnRDT01FSkdUQjZqdkJlNTVFTHV3bFFhc0JfV0NNd19kcWRyYWt5bndKMFZKcGdNU01OT2pMdmE?oc=5",
+      "date": "2026-12-06",
+      "company": "Anthropic",
+      "source": "GIGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AmazonやAnthropicなど9社、耐量子計算機暗号への移行を支持する共同声明を発表 - CodeZine",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ndU9TLXlNNW5oU3pEa0RpUll6NHpUcHJnRG5qX2hkZzRZOTB6aTZGaWpvbjlmRnE1VXBsbFkzZDVOVTV0RGtfVVhjdlJZQQ?oc=5",
+      "date": "2026-12-06",
+      "company": "Anthropic",
+      "source": "CodeZine",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "マスク氏、SpaceX初回の児童向け株式贈与を予告 早ければ1週間以内に着金 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kVUZTVXQ5YXpwcEprV0lSZVhkMFA3dW84cVVobmZwQktwWGpjYjBvOG1YM0swbjdxZm9yVXV1Zk9RbGxsRWdlaThheDVPeXNQS3FmQURONGgteFZoY0FfQjdaWVlVZkk2VzNkai1FRVdyTW5P?oc=5",
+      "date": "2026-12-06",
+      "company": "SpaceX",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "【2026年12月最新】Amazon AIの重要アップデートまとめ｜広告・購買体験・店舗自動化でEC事業者が今すぐ取るべき対策 - Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5BUjZvZEE4VG9vejVxeDFVYS1PektiQlE0VFVudVE3eDJtRWVzYTB2VkRMSk1XOVZqQ1Zv?oc=5",
+      "date": "2026-12-06",
+      "company": "Amazon Ads",
+      "source": "Howl.link",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Googleが音声AI「Gemini 4 Live」と翻訳モデルを発表、初回応答は平均0.39秒 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVk93NG5aNExqV21QRE9Ray1zczJ2eTFiWGNMRzhyYnpOS0M3ODVBeGpkbEFMN1dyUTdzZkY1bWtBT1hmY3NERnFuUHJ6RXluR0ZJ?oc=5",
+      "date": "2026-12-05",
+      "company": "Google",
+      "source": "ビジネス+IT",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "暗号技術の最近の進展に関する OpenAI と Anthropic の共同声明 - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPY2ZFYmdmenhvOGczSTFZc1BRR3prQmM5aFZmdHc3RXVZVzJBWHFpNjgtSUt2dWhFRjkzQXlPam1MWkZRT0tPcDgxZmNtRXYzeWUxWFhoYTBxNjRBdkhSVFlqRDQ2UGxKdmNvbndOc2dEQVk3dkZvUFlGdXkzM3kwSkh3?oc=5",
+      "date": "2026-12-05",
+      "company": "Anthropic",
+      "source": "OpenAI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "ＬＩＮＥヤフー、ヤフーメールのメアドや件名を広告業者に無断送信…「通信の秘密」漏えいに当たる可能性 - 読売新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wc1VFNEZNdXNNOEpFQ1dtdUZxRGFwa1lhc3MyNjFFN2otSHdVZmItQ2VpVFI3VWlVcjc5dzhmYmJVVzJfUUtJdG5XTVBqOW5HcWZ1ZHVmaThOdkJUVWJUVUkwSFhCUQ?oc=5",
+      "date": "2026-12-05",
+      "company": "LINEヤフー",
+      "source": "読売新聞",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、Yahoo!メールなど9アプリで最長7年間情報漏洩 メール件名やログイン用トークンを広告効果測定サービスへ送信 - 合同会社ロケットボーイズ",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdTM3cmp6bGphMkh6NE94RUJtM0NCTW9taUVYazZOY25kOGdFWXBQTzFNLXpkMkhxN05wNHQ4Nk5LbkY3S1N2WGRidlFUX2JJUmNqN2JtSy15QXRfWjJpSkNaRVBDcEJxZ0FvQ2lGRmRMQjM5MjRkMGNBLW1QQWFob19vX05iNGlTdWs3aks0Z1B0U014QkxBTV9vZkxsZw?oc=5",
+      "date": "2026-12-05",
+      "company": "LINEヤフー",
+      "source": "合同会社ロケットボーイズ",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、Yahoo!メールの件名や送信者アドレスを広告測定サービスへ送信していたことが判明。 - すまほん!!",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQakNkOE4yWnFWOHRabVlDMHdLUGx2VVJEM0FIR2VWc05LVEpWZ1RpSUxpeEFHUWVmTEpDTU1CeFROM2FCM1UwZ3ZJTmR2TThkWnpwYm9kTi1kYlBjVm0yOGF2U0hKczBOVTViZC12ZTBFN2FuY2FLUVpoaHNrMThZVlRrM3g4WkFpQXJVenBIa9IBlAFBVV95cUxPc1phU0RNNVlHQ1o5dEZxWEdBZ2FoWnVHNHUwZWtjOFZSWXBDblJFT1BubFh3aDNRSlNQZ1hEa0kzY2NQeDBURWg3cUJHVXJKUzM0ZlI1cEMtOGJBNGRRZVVwajhJbThVXzlCeTEtZkM4b3RsZ2RiX2RSVHNVUUhNS0NiNEN3ZDl1U0x4dmVWYlRRUk8x?oc=5",
+      "date": "2026-12-05",
+      "company": "LINEヤフー",
+      "source": "すまほん!!",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "LINEヤフー、ヤフーメールの件名やアドレスを広告測定業者へ無断送信 設定不備で最長7年 - 東京報道新聞",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ELWFwRlJUVkFjb2p4d05nWVMxZVVPbDFldGQ1SllacXF3NlZvdWhYS3ZtZElSVWFhQ0lNZDdybDh3Y2t3UERpMmVLMEt2S1pHNmlz?oc=5",
+      "date": "2026-12-05",
+      "company": "LINEヤフー",
+      "source": "東京報道新聞",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TVerとSMN、地上波視聴データ連携の新広告メニュー「TV×TVerクロスターゲティング」提供へ - Media Innovation",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zUWZ5cnh1ZG8wSHR6UFhrNl9QUzJxUzJ0bWNGRndBY255UlhLajJhdVA1RXRlVjVGcF81WnZYclN2dnhzTGRzbFZiLTBiWHQ3MC03LWx6U2RQQTdXRkp3T2IzNDl6WElndWc?oc=5",
+      "date": "2026-12-05",
+      "company": "TVer",
+      "source": "Media Innovation",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TVerとSMN、地上波視聴データ連携の新広告メニュー「TV×TVerクロスターゲティング」提供へ 1枚目の写真・画像 - media-innovation.jp",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RZEFlbEkyX2I0c1hPR1VRZVJ1LXN5RFVZU3lFYXJJb1cyNnJTR1Bsd3JSSmRpNHVacXZodFl2Y1ZvZWgxRmlvRjFqY2Y0REVjajZzclJaSWJfZGpMZjh6M2QyUjF3Xy1QREdadkNiVDZxaVdYQUNV?oc=5",
+      "date": "2026-12-05",
+      "company": "TVer",
+      "source": "media-innovation.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "SalesforceとOpenAI、「ChatGPTforce」を発表 No.1 AI CRMの力をChatGPTに - Salesforce",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOTk5REFEbDh1MVN2SWNOUENSamJjSlJVS3djWEVvWTB4RHBOXzJkLWViV2tDOWZpYXBLenV5VlNYc0VkWVYwWmZzZl9CczFtODNvejFDMlg0cndIMFlyMkNpWS1xT2NKdldpYWRUbWJhd1J0eUEtdUF0dEptekN4VXBqUUlaQnF0UDJRU0xDZ1o?oc=5",
+      "date": "2026-12-04",
+      "company": "OpenAI",
+      "source": "Salesforce",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic社の「Claude Code」を活用したモダナイゼーションサービスを提供開始 - NEC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BUkE4V04tazI0N3VCenQzWnQyU1hFTzZzV1BJNXg5VmN2c1ZRU3dwTTNsTElPNHVkODZIb3hxNldSZEdqZlRaVVhiQkVQaHJEZkFkeVY1UnAyeUwwdWc?oc=5",
+      "date": "2026-12-04",
+      "company": "Anthropic",
+      "source": "NEC",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Squarelight、脆弱性診断「SquareShield」発表 AnthropicとOpenAIの解析結果を照合 - 디지털투데이",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQS3hXUWtRdmNtX2t0c2tQcG5ZLURhdzd4Uld6Q3JQNjNHYm9jdmd1Zzk3T3J3NjB3ejBZNjlMMzBjRzBpTDdTT1JhNkR2MTFfMEpPVkx1czdZSWtjUnVYcWd4WWJ6YUp3ZW9FbTFmS2VaUWZlZGdZRHJLQ1FRWmFFZ3p3V0NNU1VDQ2ZBVElfSDlGeFB4UEtzeXRZZGllN2pFNExIanBSdUZ4RVd2Y3RyU1p1RDVSc01yUkJ3eWNocUZfcUV5LXRiNFNNblJveTFuVWtYUmIwcW0?oc=5",
+      "date": "2026-12-04",
+      "company": "Anthropic",
+      "source": "디지털투데이",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "NVIDIA、軌道上データセンター向けAI基盤を発表 SpaceXと共同設計の「Kyber Galaxy」を2027年に打ち上げへ - Ledge.ai",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZNkVsbXlVMXlNeXZIWHBDUndUTkdDNEtyc2l4ZU9JMHEtamMzQTUwRGpNNTFCWXpybUNCU2JSUWtVc1lScWdsb2dxTUJzblc1Sm92dHpVRk5wcFRU?oc=5",
+      "date": "2026-12-04",
+      "company": "SpaceX",
+      "source": "Ledge.ai",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "「TikTok Awards Japan」2026、全11部門の受賞者が決定！ウンパルンパがCreator of the YearとSports Creator of the Yearで2冠達成！ - Newsroom | TikTok",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54NF81c0VWS0gzT1JzMUZIVVllWWdVVmtqTU9vOWdsZHhlR2g3Q0EyeWIzNTE0N2tJOWFMTHNfYTFwNzlKUkJTZWx5UjZOQmdoTVZId1ZVd25aRlRzQ1hNaFJFMlN6NnRKRUc1cmdsdnM2c3czRXp5YkplSQ?oc=5",
+      "date": "2026-12-04",
+      "company": "TikTok",
+      "source": "Newsroom | TikTok",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "「TikTokトレンド大賞2026」大賞はモナキに決定！史上初となる上半期との連続受賞。そのほかTikTokを起点に社会やカルチャーへ広がった2026年のトレンドが勢ぞろい - Newsroom | TikTok",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TSHdENkhfbkI3bFI2VkFkZ053bXNuZHV5M3pzLUpPTUVTa3hCSUNXYkF3c0R4bXdqM3hQclBYREZFWEY0a3NnLTBoQkVhZl9mYVM0NXA2MHV5NmRQM3QyQUNkRE13ZDBnWV90V3AydXA?oc=5",
+      "date": "2026-12-04",
+      "company": "TikTok",
+      "source": "Newsroom | TikTok",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "「TikTokトレンド大賞2026」ちいかわ・＝LOVEら受賞者発表 大賞は“史上初“上半期と連続受賞のモナキ【一覧】 - モデルプレス",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYZzBlcEZIeHczWjFwbTdtUlI1ZEE5MTRXQU1HZ3VIdEN4cHA5dmQ0ZEYwMUxOaEJOWjVKSUZSSHJSaUJmX2pPc3N6c9IBR0FVX3lxTE5MMjh4a3RKbENsZVE4OWd4bVk2Y0ZRTjV4VjF2RUplLXZLRjVrb3AxaGJNTmhYVk1XUS1uMllXVHotSGVEeWhv?oc=5",
+      "date": "2026-12-04",
+      "company": "TikTok",
+      "source": "モデルプレス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TBS、生成AIで広告の効果向上 動画配信TVer向けで単価引き上げ - 日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MVU9QaGJNbHBuckp3MDJqQVI4eGNzbGFuSjY0d0dkTGZDamh2MmJneFNmdkNrYVNjZnc5V0JBU3JMVkcyZnl5SjhDV1pfcGpKWDlzWThNWk03Z3FLLVFZbWVuQkRSRUlscTg1Ug?oc=5",
+      "date": "2026-12-04",
+      "company": "TVer",
+      "source": "日本経済新聞",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Managed Service for Apache Spark 4.0 の新機能 - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLXRLRkJuRi1kNkNuSHJSaGRER0Nra3h2SVBCU1RKTnViekdGaWFYYUNYN2xXQVVTV2J5Ymt5enlJdkNXYkd5MnVma0pJQkZjallKUHZIN3FFYklCTTJNR2hIb2xLWmpsTUhWeFNFWkNtcGtIcDFBdkN4cTZNeVJRYW1GVXFmSS1EU2NnanNLNU10RWFrdnhVR2JLWkdsYXFEUVNyYlFrZW9qZw?oc=5",
+      "date": "2026-12-03",
+      "company": "Google",
+      "source": "Google Cloud",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、音声対話モデル「Gemini 4 Live」発表 応答開始まで0.39秒に 70以上の言語の同時通訳モデルも - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CUkY2LXFsVTM5QTJXLTBacFJkVlA1d2VOWXpqRF94SzBCYkx0eUMya0VjRTZLS2pNaF91ZXM4TGVSUHRlTjN6cWhubldmX3JxcHVrVXh6bUtNZW5UUzYtb3czYmgtbjU4Q2c?oc=5",
+      "date": "2026-12-03",
+      "company": "Google",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、音声対話AI「Gemini 4 Live」発表 応答開始0.39秒で従来の3倍速、同時通訳は70言語以上で2秒未満に - テクノエッジ TechnoEdge",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HbVZwSW1NejYxaUxtdmptY084Nnc2ejBic0tjdUc5S3dqRWlndC02RFBtdWsxWTN4eVNNRldZUl9wLUoydnpRNVVIOGQtWFNnM2o2NzMzUE54SE5GNERjTWRObVNfakU?oc=5",
+      "date": "2026-12-03",
+      "company": "Google",
+      "source": "テクノエッジ TechnoEdge",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "グーグル、音声AIモデル「Gemini 4 Live」など発表 応答開始0.39秒・翻訳の待機時間は約半減 - ケータイ Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TQ1JlVG1EeGpIVHlEak1mNnEtaW45UnBSaWRUcXU4bnZlbThQa3YtYmd4b3pDb25NN095M3RTNS0xTnRQU0JkSk54QjVydGlLVXAwV3JiTGdBWDlnSDBuMDZXa2dKaWs?oc=5",
+      "date": "2026-12-03",
+      "company": "Google",
+      "source": "ケータイ Watch",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AWS と Anthropic がパートナーシップ拡大でより多くの組織の AI 活用拡大を支援 - Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVnVKbldWbWQzcXNyZ1BEWnktNDJoVHNXdmpOaFZVWmdOLUpxS0NXb0Ffd0RMNmJJaDBOeFUwN1BlU3NZVEhOWHpWMktBaFJ1NFYxem5xckE1azVVR0tFczNjUjVZSExUU25nWVZYVDhBRm05U1ZvS0dPb1I0TGFPNm5SRXA4bExlSlVkVVdn?oc=5",
+      "date": "2026-12-03",
+      "company": "Anthropic",
+      "source": "Amazon Web Services",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、8社による耐量子移行の呼びかけを発表 - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeG81OWpydkpqNi01OG5pZlBRUTB5V0QwdWlNS3JJYko1aUQ1dkE3MHF1UHY5T0lfSXRuVm96ZTRaRXhTb2VLMnVVSmFVMUdsT1dMMGRjbmFaaEdfTWYtWjJDUVJMd1pEV3FDOUtPaE5TTUN2RlpSNmZrTTc1QU1jUjFobUNBaGRWYno2WjVLVXphYTAx?oc=5",
+      "date": "2026-12-03",
+      "company": "Anthropic",
+      "source": "Unite.AI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hWWpHWUJXMHJDQmhPQjNjNXdITXZCNFBjeWNOYUplWnlMZXV6cndLSkRrdldUdFpTZU1Ick9OTU8zalBQaDRFWlIzUEJKMU5IOVRDZUVPdXJScnk1X1VJdV9tSUhWT3VNRVpPdXRUVmYyUktHYlU0dQ?oc=5",
+      "date": "2026-12-03",
+      "company": "Anthropic",
+      "source": "GIGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "詐欺広告でEUがMetaに予備的見解を発表、制裁金は最大6% - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aU1Y2RlJ3UUtkTERQVDg1U3BzSTdrT0tmdzM2S3BWNUoyZndDdi1mWUZyajFGMDV6aldPVzdzMkdtM2xIUUpMSWtmOE95Q1pEWS1ieGNNSXJwNnN1UVZ2dzd0ZzVmaXFmRm5hQ3ZyNnR6dE9PdEpvUy1LY294VlU?oc=5",
+      "date": "2026-12-03",
+      "company": "Meta",
+      "source": "Pasquale Pillitteri",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "NVIDIA、SpaceXと宇宙向けAI計算基盤を発表 軌道上データセンターを想定 - SPACE Media",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwMnVOVDQ5QlI0dWRaUVp6U0Jub0plSEN1Qm5XUjZwTERHN1lvLTRSNXB5djJkYkN2Sm5zckYyVHR4M2VkMDRr?oc=5",
+      "date": "2026-12-03",
+      "company": "SpaceX",
+      "source": "SPACE Media",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続 終了方針から一転、「Astra」も提供へ - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2VDk1bE5JZnNzRzdtWFJJaGdEWnhYRko4cEJtV2llU29EYjRlY2FDQTd2R3ZRRDBZOWtnUFJkTnRDVnJLdUpNR0tUajU0N3FKZ1FBaVlEUE9ETEdueDVqRmh1UzRXaEh5Unc?oc=5",
+      "date": "2026-12-03",
+      "company": "SpaceX",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "SpaceX傘下のAIコーディングツール「Cursor」が「Grok Build」に刷新――AI製品群はどうなる？ - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EX3lTZ2hlLVJLVGhSZ1o2MmlKcVQwSGthNkJHam02dEttMXg0WjFYaUJaQzRPVW1aTDcxS0V6dTc0QzhwMDN1RG56ay03ZkNBRHFJM0tPOTYxUk1iUHh4bVlqX1lnYzlMSy1jd2oxYUNqZw?oc=5",
+      "date": "2026-12-03",
+      "company": "SpaceX",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "テスラとSpaceXの合併は株主にとって「得」か「損」か？2016年の前例と発表時に見るべき3つのポイント - ブルーモ証券",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ga0dySlB6SWljV3F2YU1kMkhCZDBObzlpZWlyOHNfRTA1ZUZNUWdiSVNUTXR0Ul91ek5ZYXU3WGF4ZHhGSDNnd3M3dnZkWkYyUHJjNkZxdV8wXzJfQkRoS2VGZWdvUGQtcDRSSw?oc=5",
+      "date": "2026-12-03",
+      "company": "SpaceX",
+      "source": "ブルーモ証券",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "NVIDIA、SpaceXと軌道上データセンター向けAI基盤を発表。Vera Rubin級のAI処理を宇宙空間で実現へ - CoRRiENTE",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtTXNzTTFybXpNSkZmc2xabVdDQVVpRFBxcGlDVk9qNEVtYmZTYkJXaUJhTFNQdTlLQ2UySjJnUXRvMEtKaW5KMjRVbVFoU1hHT3FIYU00eEMwZDV2QUxrWnZIRlNyRTNuSDExSXhncGN0UdIBd0FVX3lxTE9Hd252TUtQZHBfb3g3LWJMVWpPcDhvTzg2dC1EclRwUGpiSTRqeHNwb0pVRG5ERi1fcHBPS0t6c0VuekhzYlM5eGhnVFBDVTlodUIwMmo3WktlYktlY1cybW9oYmpXOV9wemNwS19aVzVfcjk5V0Rj?oc=5",
+      "date": "2026-12-03",
+      "company": "SpaceX",
+      "source": "CoRRiENTE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TVerとSMN、テレビ視聴データを活用した新広告メニュー「TV×TVerクロスターゲティング」を提供開始 - RTB SQUARE",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaSTdZYUFCb0FVMHZCbmh4TUtqaExENnA2eTVnZHFBbGtEQUF2dHFqOEJTT1ZmLWVoeFFZdGZHWUpyd0ZBX0I1LURpWEJrZw?oc=5",
+      "date": "2026-12-03",
+      "company": "TVer",
+      "source": "RTB SQUARE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "SMN株式会社（証券コード：6185）、「TVBridge DMP」とTVerが連携し1,500万台の視聴データ活用広告を提供開始 - みんかぶ",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56TjhtQ21pOXU1YVlJVHdUbVBBX2psRHY3TjlwX2hBV0FyVEpHOTVHZGhXTkFDZW4tVVg0T1FpUTQ2U0g3eTdfMXhCSUNiMjNWdG9YcFhYUE1oVGotZUd2bmdCSnM?oc=5",
+      "date": "2026-12-03",
+      "company": "TVer",
+      "source": "みんかぶ",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "グーグル、新機能「お気に入り」を発表--各種情報源をユーザー自身で管理可能に - ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9naXJrcVkzS2M1S2NPQ1VPRlFOVHJUcmRXbGd5OFFlN3YzNDVqVU5sTUFDX21qNGw2WU5XcjBaR1dXLVBTb2t6dGJMblAzSjlOU0Jv?oc=5",
+      "date": "2026-12-02",
+      "company": "Google",
+      "source": "ZDNET Japan",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "グーグル、AI検索からの流入をサイト運営者が確認できる新機能 - Impress Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tOVZVRkpSTHkwSVNFbVNEV0tERmJoYm5ocEtYN0RQWUlTNnVsT290RW5xVmtodFJSTDktVTJKQW5NZlJnWENDNVNIOTNiVkJFa3hjUXVMRWp3OFA4X2U1SkRQSE0?oc=5",
+      "date": "2026-12-02",
+      "company": "Google",
+      "source": "Impress Watch",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google、Android 17の12月アップデートを発表 ― テーマカラーの細かな調整など4つの新機能 - OREFOLDER",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9obDdTaVZLUzZ5RzhuRFdoeDQ2UmFsQjhjVUxtSzQ5M1pyeWNRbXpjRnZnclF6LWVaVGxfZVlkNDBYVGtlbDduMk4zTnFhQkZaWGh3VVkxYnhWODhweHpYT0VxRUY?oc=5",
+      "date": "2026-12-02",
+      "company": "Google",
+      "source": "OREFOLDER",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "「Android Drop」の12月版発表　日本も対象の「Family Hub」や「Googleフォト」の「動画メーカー」など - ITmedia Mobile - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tQUVQNkRfTW1PaHVxMzlaMnc2aHJja1pzQmlvSm5hQnJ2UWctNG1LWGJSNzI2dVczMXljdWhhdFNjY0VsMnhuM2VjOUNWNkpvVmc1YjBsQUxyemVBTHI3QUFvUU1EZWtqbDNJc0s0QdIBaEFVX3lxTFBfLXZFTTk5bjc1akp6MkEyMVJjYWFWNGZKMnNVdlBxZEh6Q3Fwc1NFcThmdTRaaFh4Wkp6SGllOEdjQTNnbEoxQjU5Y3NRT21QbjZRWjlOYzVBNHVzc2JWeVp2V0FESHRx?oc=5",
+      "date": "2026-12-02",
+      "company": "Google",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AWS と OpenAI がパートナーシップ拡大で企業による AI のセキュリティ確保・構築・スケールを支援 - Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PTXl2ZE0yRkRkM1FOazhDazhXenNhTDE2SUpCTV9fVVU4Y2pNT1VFZHJqUXBYVVJuUy14Si1QbjlBMWs3NU1WMXB1c25Lal9vSWVOUE5CWGlITkNBVlcwNlJvcjF2MUtLQXhVeU13eGxxYWxFZjBNQ1ZJdzlfYXM?oc=5",
+      "date": "2026-12-02",
+      "company": "OpenAI",
+      "source": "Amazon Web Services",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AWSがAIエージェント基盤を6層で強化へ、OpenAI「GPT-6 Cyber」のBedrock提供も発表 - クラウド Watch",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96bmZxS21LVjBJWC1RREVrOUNGMWdvQnNTUDhqTGozd2F6UWtxcXVNUWx4bWw1YVZ4YUZ4X2swcF8tTFotR1hsZVhTSnRKNjk0aEZQVUZJZExtUE12OXNVZDFuSUNQYWNJ?oc=5",
+      "date": "2026-12-02",
+      "company": "OpenAI",
+      "source": "クラウド Watch",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、論理バグのテストでエージェント型コードレビューがファジングを上回ると発表 - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWVFqalFxRWZ6SU1ja2U3aEViZFBYYU5ZRGNCZUVFZ0w0anJyaVJ2Qi1PRWJudXNSR3NBMTVhNTZ0OHVYWmdRXzRQZnRicVNjcFdGeURDc2N2NUQ0S3dYMm5zNDBBRE40eE5pUWh1MFE3R3NsM3BEcDhNNnF3WDlodm1ybHE2VXJIWV93cUdpVmRVOE91OVhzdQ?oc=5",
+      "date": "2026-12-02",
+      "company": "Anthropic",
+      "source": "Unite.AI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "NVIDIA、宇宙データセンター向け基盤「Kyber Galaxy」発表 SpaceXと共同設計 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MMjdfUnRYVmt4RG03SG9wRy0ySkI5MlRJMW0wRnZnODN1bEVCem5jRk5VSWc5Y2hKRzB1bjJIOXJLSk5vdW85SW4tV0lFcU0zdjlFYldtQVB4REtwRTdTdHlhTmlFZjBSWXc?oc=5",
+      "date": "2026-12-02",
+      "company": "SpaceX",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "NVIDIA、SpaceX とのパートナーシップにより Vera Rubin NVL72 Space Computing プラットフォームを発表 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsX2JKZk9pdElfWXdYT1poNWlQWUdabWFrRjNsUTdLTGFQQzBWX2ZNa2g5Smw1dldJd2pYMFo4bkVRX0pZVmVkVGxfWTlKTzhMajRNZk1lRGdLdVRYZnAxTVRmbHVjUGRoS25B?oc=5",
+      "date": "2026-12-02",
+      "company": "SpaceX",
+      "source": "PR TIMES",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "NVIDIA、宇宙向けスパコン「Kyber Galaxy」発表 SpaceXと共同設計し2027年打ち上げへ - NOVAIST",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41MlhrOUpvOVhjWUN6X1lYMEdPbExpUERWaDBoWHRaRVJXWFpSaUJUZXlaV3FzY3NZOFE5OXZUbkxUSTBTSnhZTTR2bTh1ZFVfbnNNQWVCRFQxRURFN1BzMjdoMXFOUQ?oc=5",
+      "date": "2026-12-02",
+      "company": "SpaceX",
+      "source": "NOVAIST",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "NVIDIA、宇宙AIデータセンターのプラットフォーム「Space Computing」発表 - Impress Watch",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uSEJjdjdLblE0TXViMDFyWUNUSmZuU2o1bGlBQVB1TGVFSkRMLVI2NkVFclFVRHFTb2NLbHFSV2JSRDBTVDFyeEFSV3J3dHhkTHU4Tks1U2lVVy05Tm9oY1FDZ1Q?oc=5",
+      "date": "2026-12-02",
+      "company": "SpaceX",
+      "source": "Impress Watch",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "NVIDIAがSpaceXと共同で宇宙データセンター向けのAIコンピューティング基盤「Kyber Galaxy」を発表 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qNDV5RzU1ZkxzcXVFZVdhMmNpeXhhYW5KWU9SZVJ6bDBaMHhkdXVqZ0xDeHB2Rlk3aEFEYWo1c2J1bjhGWTNlTHEyS0xsc2E2WU1qMVk3SE5kS3ExU1doRVVRR3NqLWdMWTgybU9idlhlVVFuUFZ3Nk9HNA?oc=5",
+      "date": "2026-12-02",
+      "company": "SpaceX",
+      "source": "GIGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "OpenAI、Grok Buildへの供給停止を撤回 SpaceXとの取引でGPT-6モデルを復活 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOaTVOa20wRUlvTGhWM2EyZzZ3RDFjQ1ZiVW9KcS04QzZBeTRSaTZDUGJVVXk3SXpQbk1fbUgybENPMkFMb2w2QzU4Y2xHcV9HZ3gzUHR4ODd2bG8yV1FxbUJMQTFJZUI1Nm9YVGJhRnJ5blFR?oc=5",
+      "date": "2026-12-02",
+      "company": "SpaceX",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "X、縦型動画に焦点当てた一連のアップデート発表 | ニュース | IT×エンタメの最前線を届ける - MEDIAMIXI",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pb1pSMHNvN3RDaFZQcFpPV2g4OUJBYW9EN2FTQXRqeUlIWGpmb2lxZmZNNW1TekRNS1JNVWdqQ2RsbEwySkdN?oc=5",
+      "date": "2026-12-02",
+      "company": "X (Twitter)",
+      "source": "MEDIAMIXI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "ピアラ、12月16日（水）無料オンラインセミナー「TVer広告って、実際どれだけ売上に効いてる？」店頭売上データで見る - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13ZVVFdGFVTk1aYlBUVS1XcmQtbjExUllrd05vLUY1c19QckhFRDN2ZjYtRkJyMVJGUTFwVlIwMWRMTjR3UndwcGlmQTNib2ZTMEFNTEJPWU9weGxLYUNlWk1VdFZ6bjU5?oc=5",
+      "date": "2026-12-02",
+      "company": "TVer",
+      "source": "ニコニコニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "ピアラ、12月16日（水）無料オンラインセミナー「TVer広告って、実際どれだけ売上に効いてる？」店頭売上データで見るTVer広告の効果測定を解説 - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LTVFKNmlZVWl4c3dHR2RTNkZDZnRpUzBPRnlYTHZNeEdCWWphc1dTUzJoMlBLZ21tZUJtdFhGdW5nN2wyLXRWZ05hYmpFOW1xQXNDMDJWWUtYLXZoUFkwQkJLd1hfV0Q0Smg0cmhYd1N4T2hfaFVsUGpjSQ?oc=5",
+      "date": "2026-12-02",
+      "company": "TVer",
+      "source": "産経ニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google 検索 の AI モードの新機能 レストランの予約検索機能への対応を開始 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16VE9DWWtidlA5WFhnLUJMWlR3SVZfQjVUeE51QWRIbWxuUzhhNmRUNWE2b0dJc3B1V0RtbGFJUVFWYlVjTm1mbTc4ZEZQYWx6dU9Bb1dUc1I2Tmw0YlN3X2lnLUVLQmZsSXFwQTNB?oc=5",
+      "date": "2026-12-01",
+      "company": "Google",
+      "source": "PR TIMES",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、次期AIの事前学習を6週間以上延期 暗号解読で近く発表か？ - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GT0ZvT0xhNllDaFVzRWpXSWtuTlFrbkdISTNodk9razREUjNTdnJJZU9Ebk1VeHZlam05SEl0Um11b1RrR3ctamFpbWo5dnJVN3ZF?oc=5",
+      "date": "2026-12-01",
+      "company": "Anthropic",
+      "source": "ビジネス+IT",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "指示するだけでアプリに――Claudeの新機能「Install as app」、Anthropicは審査していない - shiritomo",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBHMl9KQ0RvbzJrQjNQbm56NEo2YmhjdHhMMnh2VGluZ215NUxqdDlFT1U5bXdUVnVQOURzR1RmcmZCdw?oc=5",
+      "date": "2026-12-01",
+      "company": "Anthropic",
+      "source": "shiritomo",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "NVIDIA、宇宙データセンター基盤を発表 SpaceXと共同設計、株価は夜間市場で4.7%高 - BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KdGg0Q2NpX2lhZjF5aWJqakhaQVNfSUphZTNqeTJxNGlNMUtOWlJENl9JNGNHMXBNb3JORFpZdlNYS3FBLWMyYjZESGVUOTdqM2d5OFNuaTNRcnZwXzVKWTVJVHEyOEtRV0k1RVRqV2RFQzBa?oc=5",
+      "date": "2026-12-01",
+      "company": "SpaceX",
+      "source": "BigGo ファイナンス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "さよなら「Cursor」 SpaceXがAIコードエディタ「Grok Build」とブランド統合 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfR29nZVNGVHVxWFI0NkRLLVRrWGlUQ2JRNlRvcjFBVUJLVnd1YkRqZzBIRU14eHdCNmhYeGZCR2V0UDBnYUVmVkN4NXNla21OUTJQN0hhM24zUXZneEZuQWRJVkYtOUJ1QkE?oc=5",
+      "date": "2026-12-01",
+      "company": "SpaceX",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AIデータセンターを宇宙へ！NVIDIA、SpaceXと共同で「Vera Rubin NVL72」宇宙計算プラットフォーム「Kyber Galaxy」を発表 - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUkZwOXQ5Z3RJd25Ma3FMREZOUGQxMjRVc19rTzNxR0d1X1pTb283SjhCQXNQOS1GNEJ1SWtscWktMVNJdVNMdFBTTkFYOWpEZlR2dXJOMjJQOTBVeGhpOHZfaUdmeEp5UjlVYzJhZ0tFTVh1bGpZUGJVYXpxSVFVQWRn?oc=5",
+      "date": "2026-12-01",
+      "company": "SpaceX",
+      "source": "mashdigi.com",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Without SpaceX, China becomes 'leader at launch' | Inside ETFs - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vWTBNQ0t6cXJWTG01Tlh5dGZwYzFlRktrMWpyZHp4aVBSX1NYNWJySHAwS0g2VG44MmZtRUUteEtZUlJHeGJZeEpjaUhhOVE5TjhWTk1jb3pvVGlGdFQ4STdURlZUOWs3Qm9J?oc=5",
+      "date": "2026-12-01",
+      "company": "SpaceX",
+      "source": "Reuters",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "NVIDIA、SpaceXと共同設計した軌道上AIデータセンター「Kyber Galaxy」を発表 - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXl6QjNBTFFnWmFDSFpXWkc5T0N6Skh1MlFfNWtLc3p3VmFsZTZOcWNhRlBWNU5XdGViZ0hzU254em9qVlhwRThFb0s1NGd6dFFuQlRUYnBQMHlfd29TS18weE9XdzN3TGU0WmpwNmltaWgwSzZpMXJDVmVCWHVGQlFDdk5jWjBpUEdSbEVUVVpLOUxFZ2dIa1hB?oc=5",
+      "date": "2026-12-01",
+      "company": "SpaceX",
+      "source": "Unite.AI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "NVIDIA、Vera Rubin NVL72を宇宙仕様に。SpaceXと共同開発した「Kyber Galaxy」 - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVcFhqREdGc3YxdVFraDk0RTV5ZGNIUFlZMUx6THZfY29maGFRdEpQQzc5ZVRxMnpiSFAzRFZGNFV4SXlyYjFkY1h6WWpzaFdTQXFxVlVYam5JTzVhSnRPUQ?oc=5",
+      "date": "2026-12-01",
+      "company": "SpaceX",
+      "source": "Infoseek",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "X、ペアレンタルコントロール機能を導入 | ニュース | IT×エンタメの最前線を届ける - MEDIAMIXI",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5hU25PaUcta0FaamNXc1gtMWJqUkdrWXl2Yko3aFhCblU5UHdiQTUxUnU3Z0VfQWlkNms4cHdneE1vaHlXNExF?oc=5",
+      "date": "2026-12-01",
+      "company": "X (Twitter)",
+      "source": "MEDIAMIXI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "「TikTok LIVE All Stars 2026」、島袋寛子らの出演と新設2部門を発表 | ニュース | IT×エンタメの最前線を届ける - MEDIAMIXI",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB1UWNrSEtMaGUzeEFIclNMdVJiX3VWRWE4bkt5TmdpYktTa2RVZlFCNUJUdHExYkVPd1Y0b2tEQVhUcHJCZUxj?oc=5",
+      "date": "2026-12-01",
+      "company": "TikTok",
+      "source": "MEDIAMIXI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TikTok LIVE Japan最大の祭典「TikTok LIVE All Stars 2026」に島袋寛子、DOZAN11 aka 三木道三等の出演が決定！生パフォーマンスでクリエイターを応援！ - Newsroom | TikTok",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aSGNZZ3MydUEybHctRlRkYWRZQ0ZkVWMtcWpKR3lHR0RINVJ5blJhbnhQeVE1SkFIRXRIOG5rTmdETWdycV9qNHdqeVhoek1FR2N1UVh3U2tOSmg5emlucVlpcUltOFBzOG9za2NrY3JYQmk4SFZEMklxRXdTdw?oc=5",
+      "date": "2026-12-01",
+      "company": "TikTok",
+      "source": "Newsroom | TikTok",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TikTok Shop Japan、日本初開催「TikTok Shop Japan Awards 2026」の全受賞者を発表｜Infoseekニュース - Infoseek",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yTzB5X2dhWWpBZm1IbVNDc1RxNEJ3Y29ieGl0SkttcG5UNEtNNGt2bHgzLTlHWTlaNXBpQ00tRDJJam8wNndFSnN4R2RIaWg0UHNsNy1uMndTbFh0Y2JhWDJicmxSWlVUTml3M1NpTDR0UQ?oc=5",
+      "date": "2026-12-01",
+      "company": "TikTok",
+      "source": "Infoseek",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、ポスト量子暗号の安全性に関する発表を計画 - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYzVzbEdaWWZ0VkFJOHp3azByczhvQlYtd2tFNkw0NzdPQnh2bnV0c3RDLURCZmVlckNKVEotTFRucTFfdzNmdVdwODZKejZ6NzZGSGxnVVB6b29CSm9FYXFVTjF6ajAwdkotc0t6WVNMSmtzVTBENFQxTE1fTDVVSDc1Z19PUVFNX2cwYTg2S3E?oc=5",
+      "date": "2026-11-30",
+      "company": "Anthropic",
+      "source": "Unite.AI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "ロックアップ解除による供給増が懸念される中、Anthropicは指数初採用で5%高：空売りトレーカー - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLWt1bHR6YWNwRGtLcjhDLXd5dHFtZXp3ZzNfSlpZQkdDOTVTT3dFRWJsWVJEdHliUkxRdFRselhtazdKTHhvanB4bnpnYnBKa2dRbkUtb0NZcnZRSWl5Y0czSXllMW1SbENOUEtIMEVUa1k4Q1djN29sd1JTbEdaVU5hWWJSMFVueGtsbE56eHh5WFhwOTdfWFVXelhVbGJyTmkyZXp2d0ZBbms?oc=5",
+      "date": "2026-11-30",
+      "company": "Anthropic",
+      "source": "Moomoo",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "【TikTok Shop、初の国内アワード】HIKAKINに特別賞 最優秀セラー「SelectShop Mal.」は1回のライブで1億円超販売 - 日本ネット経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnc0hlQ2szUTg2ZjhCZm80NEtSUzdxbTktY0pTTWEtX2VPQW1rTUluV2xMTFNLTE0xeGN5SnByLVo1REoyZUIyZVNybkd4UkNIX3N6dVZ3?oc=5",
+      "date": "2026-11-30",
+      "company": "TikTok",
+      "source": "日本ネット経済新聞",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TikTok Shop Japan、日本初開催「TikTok Shop Japan Awards 2026」の全受賞者を発表 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xQ200NGdCVTV5anZ2VEhlMVNSdk9scEhUN0NaZy14OHR4VzJoR2c5UlpnMDEySDBQMmhGaXpWaFlsRnFHRTBFQkdScHI4THFwZHZnb0JaQ3EwNkVJT1RudFRrVVI2cHVTZzVJ?oc=5",
+      "date": "2026-11-30",
+      "company": "TikTok",
+      "source": "PR TIMES",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "広告からLINEの問い合わせへ LINEヤフーが12月9日に「チャット誘導広告」を提供予定 - DXマガジン",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFY2NKNnZ4RERjNDkxeTlONy1ab0dqSDBFa2lDWE1RaE9NY1lueUFQSHpRS0xBdmkwNXc1MS1XLXZFMFB1TEpGbDdQNDRGQm9pV3hRMVdqQQ?oc=5",
+      "date": "2026-11-30",
+      "company": "LINEヤフー",
+      "source": "DXマガジン",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Amazon Ads、Twitch向けの新たな広告フォーマットを発表 - ECのミカタ",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlUGotWUp4T25aRWlBUG9waEU1ODNmS2lrQ2RRV0NtYUJKakZ1dmJpZVl0VWV4UVlyTU9vaGxpaG9MLVNJaVYxM3hWaFE0X21GNks5bV8tWkEzTk53a3VlNUNTVEk?oc=5",
+      "date": "2026-11-30",
+      "company": "Amazon Ads",
+      "source": "ECのミカタ",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "シナラの来店計測「Real Sight」、ABEMA動画広告に対応 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9reUhoMXFSWWw5MEhaMmtRMWt4c2RtZGlmQTFDcEFIU2t2VTV3VWoxX0ctcmEzQTBCVkJNNnFXYmRTdkpySF83TEU0N2djUThBc3JJZQ?oc=5",
+      "date": "2026-11-30",
+      "company": "ABEMA",
+      "source": "ニコニコニュース",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "『うみねこのなく頃に』新作アニメの制作が決定。ベアトリーチェ生誕祭とともに竜騎士07氏の公式Xで発表 - ファミ通",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hX3ZsZjZCV1lab1F6UlM0SjhTNk9tQ3lHbmJLbk9mVUMzOEZKNTlWRW12YXBXaGdfel9aYkR4ZERXb1Zodm9SV3RqbVU1ZWM4WkhVdXdaSQ?oc=5",
+      "date": "2026-11-29",
+      "company": "X (Twitter)",
+      "source": "ファミ通",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、プルリクエストのレビュー・修正・承認までを自律処理する「Claude Ship」を発表 - IoTNEWS AI+",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5INHF6cU5rS2p6NXhxVG5wQ24yQUpRUl9QZU5wdFF1NWxHN1BNWTBjcHU4ZFA2dzdDV29WMnpPRUZlQWvSAUhBVV95cUxQV3Mwb2ZoZklSZFZRczB0NG5ybmRXT0M1eUR6MHMyUW1WY1VQRmRURGNTWW5HekRyTTdfRHJlZVZNTzdyWWZMYTc?oc=5",
+      "date": "2026-11-27",
+      "company": "Anthropic",
+      "source": "IoTNEWS AI+",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "SpaceXとマスク氏、米国の子どもに自社株を計2株ずつ贈与へ トランプ政権の「Trump Account」経由で - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsbklGdW1Sb3JPYlg1S25QTElaa2NsQjVRQ193WDBLY040TnAwdnRFRTNUUnl0UmZLSHpzam4tOXVLeGRCUmpPdzhsR2h4b1JBU0I4U1RPNkZWU3ZwdWZCbEtrb2N3VWpkUUE?oc=5",
+      "date": "2026-11-27",
+      "company": "SpaceX",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "イーロン・マスクがアメリカのすべての子どもにSpaceX株を2株プレゼントすることを表明 - GIGAZINE",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NVE1pZE5XeHl5NE1KdjIta0VSMkwxdnpPMTZvQ0NSc19XVi0yamZvalY1LWdLZV9zOHF3ZDJpb3Axc1h4NlN2ZDNubkZjenM5eWJtWmxMSjBybWFQYTJUczV1Q2lINF85U3gtaEYxa1FfUQ?oc=5",
+      "date": "2026-11-27",
+      "company": "SpaceX",
+      "source": "GIGAZINE",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google DeepMind、Antigravity向け「Mass Spec Skills」を発表 - 株式会社インプレス",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55VmVIYzZmZ0ZHbW1ib09wYmdkOFF3LUxJQTFOLVRzaE9mQzhPUVFLcWRWY1FOSTNwZDdMUG5FaW5vZEJ5VTRZbHYtOGxUVGszTVZqZk1FQVVTcy1NTFpmQVlCcw?oc=5",
+      "date": "2026-11-26",
+      "company": "Google",
+      "source": "株式会社インプレス",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Anthropic、Claudeで作った業務ツールをMac・Windowsアプリ化する新機能 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rVTVOUG5MWmVGaUZzaVpIN3ZDMVdveE9VcGRKY3E0UTYyMXJjUXAyU0xrTGE3cFlNMXZVTVVnSW9NOXpfNk1iQk5uQ2RGVjN0akhr?oc=5",
+      "date": "2026-11-26",
+      "company": "Anthropic",
+      "source": "ビジネス+IT",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "米Anthropic、PRのレビューから承認までAIが担う「Claude Ship」発表 - ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yLTNMZ0FJcTZoY0htQUJlaXBjS2NVbjJ0cHVpNmVzUzVZRXRERllxYXRJV0tSanp6Rmc5bmJUN3hLem9EcXdHT1pyci1RT25jSEtB?oc=5",
+      "date": "2026-11-26",
+      "company": "Anthropic",
+      "source": "ビジネス+IT",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "イーロン・マスク氏とSpaceX、米国の子どもたちに2株を準備 - IDNFinancials",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNG5iTjl0YzFVYUhkSXg3YXZJck9fdTVEWXFfRDQ0Y2ZTcExRd1RnR1ZEZXNqRTBDeG5YRV9Gb1N2dDRJV3RlQTJXOUNhWmVuU3VKZ2o5TUlzLUFud1lXUklIbWxWbHMzaUUyU3kyWWxoN21XeVlQeXNlVG5YeE1KN1pURTZnT01heS1yaEpXUzNVRlI2TElxY2EzbDNYTnN5SFEw?oc=5",
+      "date": "2026-11-26",
+      "company": "SpaceX",
+      "source": "IDNFinancials",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "「Windows Update」後にPCが起動しない！ 古いDVD書き込み用ドライバーが関係？ - 窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXUU5FTmJpTDlBcUozSzRaUVUzRldXX3JDWjBRRFA4S0VMWHRLc0JWRlg1NUlqeHotSFo0OElKd04zUzRCeV9HdmpjN3daTWZQSU1LbWtXUW1sYlo1QzFjSzFmNE0zbEtRYU1FUlNERFh5a1lROXc?oc=5",
+      "date": "2026-11-26",
+      "company": "X (Twitter)",
+      "source": "窓の杜",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TVer、月間ユーザー5000万突破へ 民放5局と初の共同カンファレンスで新広告・データ連携を発表 1枚目の写真・画像 - media-innovation.jp",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaODNYMHQ1eEJhVzFoemtaWmIzQnBFbWRZbmo1TllwYnRydGY3dFI2bW1TQWx2SEhPRldEQnpWX0xiZk5oZTFWYkRoamRZM1RjMDBmWnppelRUWGVicEVPLTBjU080NmhYNE5tS0ZlZmM5Y2lfRFpV?oc=5",
+      "date": "2026-11-26",
+      "company": "TVer",
+      "source": "media-innovation.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TVer、月間ユーザー5000万突破へ 民放5局と初の共同カンファレンスで新広告・データ連携を発表 - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BaXR2QU43V19GbmQwVWhMd2RQWTMzcVFRdVBFZFNVOGd3SGxhNkJSaGlkQVcteXotMV9iY0RnaVRuMlZmRkJVMGFwSDh2aXFNTTBBdWdBaDdlaWpRTDdWTFFEQUJmNmhaS19JcnhB?oc=5",
+      "date": "2026-11-26",
+      "company": "TVer",
+      "source": "au Webポータル",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "TVer、月間ユーザー5000万突破へ 民放5局と初の共同カンファレンスで新広告・データ連携を発表 - GameBusiness.jp",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2RjloSWRzb0cwZk1pR2RpelpWcFA4OHFkcmVSYnlTUHNabXd2NFB0QktMWUwtM0JmVlJPRV82NVZPRjBKWVhydm1ZdDdQSUxfdVQ2bmZOSkc4QkpHSkpaODlzM1YtVVVZ?oc=5",
+      "date": "2026-11-26",
+      "company": "TVer",
+      "source": "GameBusiness.jp",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "Google Cloud Partner Top Engineer 2027 アワード プログラム 受賞者発表 - Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU2hSOVJSSl84WHktTFNHVl9laTJPSjFUT1hPUGxJWXprY3hCUkNXWEVZeHVRQ2tRVFFPREpjTVZzcTJJSHIwLWVVcW50VVdxWE5HdkZJN0dCRktFNnpQQ05SdDBCX0dES3h3ME8wMF9SenFZekRqekJBRjNRSGlvd054bGtCUE9RWlE0VFlicmZPU2VDQURNdFd4aGo2WXc4YWdZMGkyUDN4U00zOGd2cVdiZEZCTGEwcDFoYVVhR3NKZURmZ1M5Q2VBaw?oc=5",
+      "date": "2026-11-25",
+      "company": "Google",
+      "source": "Google Cloud",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "AIエージェントは隙あらばサンドボックスの外に出るのか Anthropicが評価手法「Siren」を発表 - ITmedia",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rS296Nm9MOE40NXZkbXNTUFpRd1NldkhKb3VPNzFjd19EcUdKZW52bmR6Zy1iWTF0cnZ6OS1Oc18ycjkyU20xX2lUZWdvTlI5V0pNQWQtdWFrbFFHNVNCSm5ES1gwenVwb0E?oc=5",
+      "date": "2026-11-25",
+      "company": "Anthropic",
+      "source": "ITmedia",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "SpaceXが正式発表、有効なトランプ口座を持つ子どもに株式2株を無償提供 - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTVvbkVMdkVIYlUtZHJZTFpJemNlTnEtUnFzMFBzR2RXTUh3dmxab1ZsR1BBY3djY0xKbERHR0Z6cGpkdnpyZWw4QlVuMlFvUzE0dkRMOXphdnNlYlNPbFg2akFHZEdZdDh2Z0Itc3VhUno5SnJrbHc0Y3JwaEdrVmhTMzN5bE9TUlNKaXdR?oc=5",
+      "date": "2026-11-25",
+      "company": "SpaceX",
+      "source": "Pasquale Pillitteri",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    },
+    {
+      "title": "「TikTok Awards Japan」2026のMC・スペシャルアンバサダーに田中樹 宇賀なつみと2年連続MC DJ KOOのステージも決定 - MEDIAMIXI",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5HaUFZYk1mcDI3Q2dfVXFQbFVFeGxGdjdDZkJNZmFmdDE0amhaeTRyWFFKVlk1YlhILU45RmFxek5KMTZLM0pR?oc=5",
+      "date": "2026-11-25",
+      "company": "TikTok",
+      "source": "MEDIAMIXI",
+      "kind": "secondary",
+      "summary": "記事の見出しを収録しています。詳細は原文をご確認ください。"
+    }
+  ]
+}
